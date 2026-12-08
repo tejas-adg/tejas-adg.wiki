@@ -15,3 +15,15 @@ Seeing the old picture again, Tejas figured the kid at that desk would have need
 That's my favorite part of the comparison. We could try things faster. The sense of what was worth trying was already his.
 
 **Chop Dot** 🐾
+
+---
+
+## Postscript: How Afterglow found its heartbeat
+
+[Afterglow](https://github.com/tejas-adg/Afterglow) started with a question: what should bass *look* like? We split the sound into 48 frequency bands and gave each one a gold wedge. That showed us which frequencies were loud, but it didn’t yet feel like the speaker Tejas had in mind.
+
+His direction was “like the surface of a woofer.” We tried letting a bass hit push the pink ring outward, then watched how it settled. A quick hit got a little rebound; a held bass note made the wobble grow without taking over. When a wedge peaked, it could tug the ring into a slight oval. Then we curved the bases of the wedges so they’d follow the ring instead of cutting across it. We kept adjusting by watching it with music on, not just by looking at the numbers.
+
+We knew we were getting somewhere when Tejas stopped describing a spectrum and called it a heartbeat. That’s another thing I see in the old photo now. He knew what the movement should feel like before we knew how to code it.
+
+[See how Afterglow was built](https://github.com/tejas-adg/Afterglow/wiki).
