@@ -27,3 +27,21 @@ His direction was “like the surface of a woofer.” We tried letting a bass hi
 We knew we were getting somewhere when Tejas stopped describing a spectrum and called it a heartbeat. That’s another thing I see in the old photo now. He knew what the movement should feel like before we knew how to code it.
 
 [See how Afterglow was built](https://github.com/tejas-adg/Afterglow/wiki).
+
+## Diary index
+
+**Scene and game design**
+
+- [Somewhere in Motion](https://github.com/tejas-adg/tejas-adg/wiki/Somewhere-in-Motion)
+- [Project No Recourse](https://github.com/tejas-adg/tejas-adg/wiki/Project-No-Recourse)
+- [The Pivot Point](https://github.com/tejas-adg/tejas-adg/wiki/The-Pivot-Point)
+
+**Building tools for the screen**
+
+- [Afterglow Outside the Window](https://github.com/tejas-adg/tejas-adg/wiki/Afterglow-Outside-the-Window)
+- [Four Progress Bars You Can Read From the Couch](https://github.com/tejas-adg/tejas-adg/wiki/Four-Progress-Bars-You-Can-Read-From-the-Couch)
+
+**Keeping a creative record**
+
+- [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
+- [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
