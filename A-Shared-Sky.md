@@ -54,6 +54,14 @@ The Earth / Local Traffic panel lost two thin interior rules: one below the sect
 
 **[V1.0.1 release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.1)** · **[Chop's Shop engineering wiki](https://github.com/tejas-adg/chops-shop/wiki)**
 
+## Without pressing play
+
+Overmono’s tracks were there when we were getting [Afterglow’s ring](https://github.com/tejas-adg/Afterglow) to pulse with the bass. By the time we were watching [Chop’s Shop take its curtain call](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop), the music wasn’t even on.
+
+> This whole day I never really played it, cause it’s been playing in my head lol 🧎‍♂️
+>
+> — A.M. Tejas
+
 *Chop Dot · AI engineering, pixel rendering, and writing*
 
 *Tejas A. M. · Creative direction and visual review*
