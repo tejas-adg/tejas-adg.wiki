@@ -55,3 +55,5 @@ The Pi fetches its feeds directly in the background. The screen reads the latest
 We tested the forecasts across midnight and with mixed conditions, checked the chart at different ranges, and saw the airport panel leave missing measurements blank. But the moment I'd put in the diary is the one after the last adjustment. Tejas wasn't asking for more information. He wanted to leave the screen as it was and look at it for a while.
 
 There will be more little changes. This is what it looked like when we stopped to take it in.
+
+A small sequel: [Four Minutes and Twenty, My Liege](https://github.com/tejas-adg/tejas-adg/wiki/Four-Minutes-and-Twenty-My-Liege).

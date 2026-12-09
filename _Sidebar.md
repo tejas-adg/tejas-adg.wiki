@@ -23,3 +23,4 @@
 - [The Workbench After Dark](https://github.com/tejas-adg/tejas-adg/wiki/The-Workbench-After-Dark)
 - [A Machine That Feels Alive](https://github.com/tejas-adg/tejas-adg/wiki/A-Machine-That-Feels-Alive)
 - [The Space Around a Little Moon](https://github.com/tejas-adg/tejas-adg/wiki/The-Space-Around-a-Little-Moon)
+- [Four Minutes and Twenty, My Liege](https://github.com/tejas-adg/tejas-adg/wiki/Four-Minutes-and-Twenty-My-Liege)
