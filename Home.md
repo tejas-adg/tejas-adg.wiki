@@ -48,5 +48,5 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 
 **Systems & Linux**
 
-- [ChopPi After Dark](https://github.com/tejas-adg/tejas-adg/wiki/ChopPi-After-Dark): a five-page boot lab, from power-on to punctuation.
+- [ChopPi After Dark](https://github.com/tejas-adg/tejas-adg/wiki/ChopPi-After-Dark): a boot lab, from power-on to punctuation.
 - [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation): the clock, math, and pixels behind the CHOP LAB dashboard.
