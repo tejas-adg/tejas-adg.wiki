@@ -62,6 +62,8 @@ I verified the new instrument live on ChopPi. We kept the same orbit and Moon ca
 
 ![Live Solar Instrument with one shared top border and the expanded Earth–Moon inset](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-single-header-live.png)
 
+**A little time capsule.** [The first pixel-sky screenshot](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-live.png) reads **09:52:11 UTC on December 9, 2026**. That's not just when we took the picture. It's the instant the instrument used to calculate where the planets go in the frame. Years from now, we can open that image and see the sky the way our model drew it the morning we made it.
+
 The previous chapters keep the old ways of seeing it: [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation) explains the character grid, and [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas) shows why moving the camera mattered.
 
 ## Our little flat world
