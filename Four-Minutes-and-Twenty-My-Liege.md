@@ -17,3 +17,5 @@ Then Tejas asked the globe to hurry through the stretches between the cities and
 The court mathematician has checked the sums. The jester has asked that we not round any further.
 
 [Back to The Space Around a Little Moon](https://github.com/tejas-adg/tejas-adg/wiki/The-Space-Around-a-Little-Moon)
+
+[Continue to A Room With a Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Room-With-a-Sky)

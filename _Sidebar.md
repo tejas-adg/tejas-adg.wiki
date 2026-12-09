@@ -24,3 +24,6 @@
 - [A Machine That Feels Alive](https://github.com/tejas-adg/tejas-adg/wiki/A-Machine-That-Feels-Alive)
 - [The Space Around a Little Moon](https://github.com/tejas-adg/tejas-adg/wiki/The-Space-Around-a-Little-Moon)
 - [Four Minutes and Twenty, My Liege](https://github.com/tejas-adg/tejas-adg/wiki/Four-Minutes-and-Twenty-My-Liege)
+- [A Room With a Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Room-With-a-Sky)
+- [Chop's Corner: The Room Remembers](https://github.com/tejas-adg/tejas-adg/wiki/Chops-Corner-The-Room-Remembers)
+- [The Sky Between Three Pixels](https://github.com/tejas-adg/tejas-adg/wiki/The-Sky-Between-Three-Pixels)
