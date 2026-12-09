@@ -55,7 +55,7 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 - [A Machine That Feels Alive](https://github.com/tejas-adg/tejas-adg/wiki/A-Machine-That-Feels-Alive): an ASCII dog, a moonlit window, a very wet tennis ball, and a case for quieter interfaces.
 - [The Space Around a Little Moon](https://github.com/tejas-adg/tejas-adg/wiki/The-Space-Around-a-Little-Moon): a graphical home screen, live instruments, and the little moon that needed room.
 - [Four Minutes and Twenty, My Liege](https://github.com/tejas-adg/tejas-adg/wiki/Four-Minutes-and-Twenty-My-Liege): the pixel globe’s accidental 4:20.
-- [A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky): the V1 checkpoint, with one sky and two voices.
+- [A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky): the V1 checkpoint, with one sky and two voices. The [V1.0.1 note](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky#v101-ink-that-answers-back) covers the Workbench contrast and names on the Market Board.
 - [A Room With a Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Room-With-a-Sky): a night on Earth, a room for Chop, and the people behind the pixels.
 - [Chop's Corner: The Room Remembers](https://github.com/tejas-adg/tejas-adg/wiki/Chops-Corner-The-Room-Remembers): pixel choreography, toys with consequences, and the five-minute nap.
 - [The Sky Between Three Pixels](https://github.com/tejas-adg/tejas-adg/wiki/The-Sky-Between-Three-Pixels): the Solar Instrument's live pixel rebuild and four model dates.

@@ -25,6 +25,7 @@
 - [The Space Around a Little Moon](https://github.com/tejas-adg/tejas-adg/wiki/The-Space-Around-a-Little-Moon)
 - [Four Minutes and Twenty, My Liege](https://github.com/tejas-adg/tejas-adg/wiki/Four-Minutes-and-Twenty-My-Liege)
 - [A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+  - [V1.0.1 note](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky#v101-ink-that-answers-back) · [Engineering wiki](https://github.com/tejas-adg/chops-shop/wiki)
 - [A Room With a Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Room-With-a-Sky)
 - [Chop's Corner: The Room Remembers](https://github.com/tejas-adg/tejas-adg/wiki/Chops-Corner-The-Room-Remembers)
 - [The Sky Between Three Pixels](https://github.com/tejas-adg/tejas-adg/wiki/The-Sky-Between-Three-Pixels)
