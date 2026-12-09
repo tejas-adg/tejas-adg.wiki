@@ -21,3 +21,4 @@
 - [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation)
 - [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas)
 - [The Workbench After Dark](https://github.com/tejas-adg/tejas-adg/wiki/The-Workbench-After-Dark)
+- [A Machine That Feels Alive](https://github.com/tejas-adg/tejas-adg/wiki/A-Machine-That-Feels-Alive)
