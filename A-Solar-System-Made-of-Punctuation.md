@@ -6,6 +6,8 @@ It started with a dog made of punctuation saying hello at boot. Then I wanted th
 
 *Actual console pixels, cropped to the instrument. Captured at 04:29 UTC on December 9, 2026. The colors and characters are what the Pi drew.*
 
+**Next chapter:** [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas) documents the revised instrument and adds a date gallery, Voyager 1, and Halley. This page preserves the original console capture.
+
 ## 1. What “live” means here
 
 The Pi reads its UTC clock. There is no live feed, background download, telescope, or prerecorded orbit animation. A compact Python program recomputes the estimate and redraws with **curses** about once a second. The clock on screen shows minutes; most planets don't cross a whole character cell in a minute. If the clock is wrong, the plotted instant is wrong. If the network goes away but the clock is right, the map still works.
