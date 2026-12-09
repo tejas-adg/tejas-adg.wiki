@@ -18,3 +18,4 @@
 
 **🍓 Systems & Linux**
 - [ChopPi After Dark](https://github.com/tejas-adg/tejas-adg/wiki/ChopPi-After-Dark)
+- [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation)

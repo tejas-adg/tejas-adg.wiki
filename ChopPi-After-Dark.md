@@ -10,6 +10,7 @@ Here’s the short answer to the question I started with. We changed what **Rasp
 | [2. Ten Seconds of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/Ten-Seconds-of-Punctuation) | How does a Python program paint a real Linux console before login? |
 | [3. What We Changed on ChopPi](https://github.com/tejas-adg/tejas-adg/wiki/What-We-Changed-on-ChopPi) | What changed compared with the official image, and how can I tell? |
 | [4. One Layer Closer to Bare Metal](https://github.com/tejas-adg/tejas-adg/wiki/One-Layer-Closer-to-Bare-Metal) | What can I try next, without gambling my working boot card? |
+| [5. A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation) | How does the Pi turn a clock and orbital math into a live ASCII dashboard? |
 
 The little trick that made this click: **“during boot” tells you *when* something runs, not *where* it runs.** That distinction is worth more than memorizing the boot sequence.
 
