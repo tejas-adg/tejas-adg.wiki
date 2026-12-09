@@ -6,6 +6,7 @@
 **💛 Scene & game design**
 - [Somewhere in Motion](https://github.com/tejas-adg/tejas-adg/wiki/Somewhere-in-Motion)
 - [Project No Recourse](https://github.com/tejas-adg/tejas-adg/wiki/Project-No-Recourse)
+- [What I Notice First](https://github.com/tejas-adg/tejas-adg/wiki/What-I-Notice-First)
 - [The Pivot Point](https://github.com/tejas-adg/tejas-adg/wiki/The-Pivot-Point)
 
 **💜 From the workbench**

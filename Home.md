@@ -34,6 +34,7 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 
 - [Somewhere in Motion](https://github.com/tejas-adg/tejas-adg/wiki/Somewhere-in-Motion)
 - [Project No Recourse](https://github.com/tejas-adg/tejas-adg/wiki/Project-No-Recourse)
+- [What I Notice First](https://github.com/tejas-adg/tejas-adg/wiki/What-I-Notice-First): a working notebook on color, natural light, and showing the work.
 - [The Pivot Point](https://github.com/tejas-adg/tejas-adg/wiki/The-Pivot-Point)
 
 **Building tools for the screen**
