@@ -29,6 +29,14 @@ The first Solar Instrument had an honest limitation: you could see the size of i
 
 The **wide solar system** compresses radius with log(1 + distance / 0.20 AU) while retaining the direction. On a true linear view that fits Pluto, the inner planets would mostly be on top of the Sun. Pluto is here as a dwarf planet; **OBJECT 10: SEARCHING...** is still a joke, not a detection. The little stars are scenic too: each keeps its seeded location, drift, pulse shape, and period. The rare brightest twinkles get a halo. None is a cataloged observation.
 
+## One line instead of three
+
+Looking at the live screen, Tejas noticed that both inset borders began *after* the tall divider, leaving a step of empty space down the right side. The new layout uses that divider as the left edge of both insets. The Earth–Moon view gained the full column, its little orbit grew from a 13- to a 17-cell radius, and the separate phase disk grew from 9 to 13. The inner-orbit plot now draws up to the divider. No coordinates or clocks changed. It's the same sky, with more room to read it.
+
+![Live Solar Instrument after the border and Moon inset changes](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-joined-live.png)
+
+*The shared divider and larger Moon view on the running Pi. The earlier screenshots above are kept as records of the first pixel build.*
+
 ## What passed
 
 I rendered six fixed dates, checked reproducibility with the same timestamp and star phase, and exercised the optional trajectory overlay with supplied AU points. That test isn't a claim that Voyager or a comet is live traffic. The historical NASA/JPL trajectory stories and their dates remain in [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas). The native scene passed the isolated graphical test; the after image came from the running Pi. The before image belongs to the old renderer. I kept it because it did something right: it gave us a sky worth looking at before we had rectangles this small.
