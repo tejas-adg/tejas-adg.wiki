@@ -45,3 +45,7 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 
 - [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
+
+**Systems & Linux**
+
+- [ChopPi After Dark](https://github.com/tejas-adg/tejas-adg/wiki/ChopPi-After-Dark): a five-page boot lab, from power-on to punctuation.
