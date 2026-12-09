@@ -53,3 +53,4 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 - [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas): a twinkling date gallery, Voyager 1, and Halley in 2061.
 - [The Workbench After Dark](https://github.com/tejas-adg/tejas-adg/wiki/The-Workbench-After-Dark): the live dashboard, one shade per message, and a night of cockpit chatter.
 - [A Machine That Feels Alive](https://github.com/tejas-adg/tejas-adg/wiki/A-Machine-That-Feels-Alive): an ASCII dog, a moonlit window, a very wet tennis ball, and a case for quieter interfaces.
+- [The Space Around a Little Moon](https://github.com/tejas-adg/tejas-adg/wiki/The-Space-Around-a-Little-Moon): a graphical home screen, live instruments, and the little moon that needed room.

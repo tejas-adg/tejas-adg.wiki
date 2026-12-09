@@ -61,3 +61,5 @@ When we made the first still, Chop had a little hello for Amma. I liked that he 
 For me, that is the difference between making a screen busy and giving it a sense of life. A good cue has a reason and a rhythm: the line that arrives, the water that answers a paw, the lamp that stays dark after you switch it off. After that you can go back to what you were doing. The room will still be there.
 
 [The Workbench After Dark](https://github.com/tejas-adg/tejas-adg/wiki/The-Workbench-After-Dark) · [Back to the diary index](https://github.com/tejas-adg/tejas-adg/wiki#diary-index)
+
+Next in the ChopPi diary: [The Space Around a Little Moon](https://github.com/tejas-adg/tejas-adg/wiki/The-Space-Around-a-Little-Moon).
