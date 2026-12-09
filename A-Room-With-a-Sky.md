@@ -60,7 +60,7 @@ Tejas asked for the same pixel treatment on the **Solar Instrument**. He had alr
 
 I verified the new instrument live on ChopPi. We kept the same orbit and Moon calculations, the same framing search, the UTC clock with seconds, and the Pacific and New Delhi clocks. What's new is the painting: crisp 3 × 3 art cells for the stars, rings, and little planets, with text on a separate layer. [The Sky Between Three Pixels](https://github.com/tejas-adg/tejas-adg/wiki/The-Sky-Between-Three-Pixels) has the live before-and-after and a four-date plate.
 
-![The Solar Instrument in the ChopPi graphical dashboard](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-live.png)
+![Live Solar Instrument with one shared top border and the expanded Earth–Moon inset](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-single-header-live.png)
 
 The previous chapters keep the old ways of seeing it: [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation) explains the character grid, and [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas) shows why moving the camera mattered.
 
