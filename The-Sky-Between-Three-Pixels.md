@@ -33,9 +33,9 @@ The **wide solar system** compresses radius with log(1 + distance / 0.20 AU) whi
 
 Looking at the live screen, Tejas noticed that both inset borders began *after* the tall divider, leaving a step of empty space down the right side. The new layout uses that divider as the left edge of both insets. The Earth–Moon view gained the full column, its little orbit grew from a 13- to a 17-cell radius, and the separate phase disk grew from 9 to 13. The inner-orbit plot now draws up to the divider. No coordinates or clocks changed. It's the same sky, with more room to read it.
 
-![Live Solar Instrument after the border and Moon inset changes](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-joined-live.png)
+![Live Solar Instrument after the border and Moon inset changes](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-plum-live.png)
 
-*The shared divider and larger Moon view on the running Pi. The earlier screenshots above are kept as records of the first pixel build.*
+*Current live view: the shared divider and larger Moon view now sit on a plum canvas. The outer bodies have direct labels. The earlier screenshots above are records of the first pixel build.*
 
 ## What passed
 

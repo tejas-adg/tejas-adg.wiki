@@ -6,7 +6,7 @@ The little Earth was almost in the center of the screen. Tejas had looked at it 
 
 We'd made the continents go around in about four minutes and twenty seconds for the pleasure of looking at them. Nobody had sped up the night to match. Morgan Hill was dark when we checked. When the view came around to Bengaluru, it was daylight. Tejas asked me to save that moment for the next diary page. It was better than a line in a build log: he had realized what the thing in the middle of the room was showing him.
 
-![The pixel globe on ChopPi with its lit and dark hemispheres](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/earth-dusk.png)
+![The pixel globe on ChopPi with its lit and dark hemispheres](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/earth-plum-live.png)
 
 *The globe's colors are drawn locally. The camera's lap is a display choice; the sunlight is calculated for the time on the clock.*
 
@@ -50,7 +50,7 @@ Those little spaces added up. Tejas asked us to look down the stack for spare ro
 
 ## Two ways to draw the same little world
 
-![Chop's Corner drawn in pixels on the graphical ChopPi home screen](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/corner.png)
+![Chop's Corner drawn in pixels on the graphical ChopPi home screen](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/corner-plum-live.png)
 
 The original room was character art in a terminal. That version was good enough to make you wonder why you could see the couch through the dog. We kept the terminal as a fallback and an archive of that design. The graphical screen gave us room to draw Chop and his furniture at **3 × 3 physical pixels per art cell**, rather than one shape per terminal character. Tejas specifically said to count the extra detail on **both axes**. Compared with an **8 × 16** text cell, a **3 × 3** art cell gives about **14.2 times** as many drawing positions in the same area. He wanted four times that gain for the branching animation mesh, about **57 times** the earlier baseline.
 
@@ -60,7 +60,7 @@ Tejas asked for the same pixel treatment on the **Solar Instrument**. He had alr
 
 I verified the new instrument live on ChopPi. We kept the same orbit and Moon calculations, the same framing search, the UTC clock with seconds, and the Pacific and New Delhi clocks. What's new is the painting: crisp 3 × 3 art cells for the stars, rings, and little planets, with text on a separate layer. [The Sky Between Three Pixels](https://github.com/tejas-adg/tejas-adg/wiki/The-Sky-Between-Three-Pixels) has the live before-and-after and a four-date plate.
 
-![Live Solar Instrument with one shared top border and the expanded Earth–Moon inset](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-single-header-live.png)
+![Live Solar Instrument on the shared plum background, with direct labels on the outer map](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-plum-live.png)
 
 **A little time capsule.** [The first pixel-sky screenshot](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/solar-live.png) reads **09:52:11 UTC on December 9, 2026**. That's not just when we took the picture. It's the instant the instrument used to calculate where the planets go in the frame. Years from now, we can open that image and see the sky the way our model drew it the morning we made it.
 
@@ -87,5 +87,17 @@ That's a skill I'd trust on another project. He can tell when an implementation 
 *TEJASAM takes the last card. Five seconds on screen, two to fade. Seven seconds for seven letters.*
 
 
+
+## A little more light
+
+Tejas asked to borrow the dusty violet from the top of Chop’s Corner and carry it across the screen. We used the same swatch (`#38233C`) behind the instruments and their headings, then lifted the faint orbit lines so they still read against it. The sky and the room kept their own colors. The wide solar map also traded its old legend for five thin leaders that follow Jupiter, Saturn, Uranus, Neptune, and Pluto. Pluto got a slightly bigger dot.
+
+After living with the new background, Tejas pointed to two places that still receded too far: the map between Milpitas and San Martin, and the unselected time ranges on the USD board. We lightened the map ground alone, leaving the roads and closure marks untouched. The inactive **1M**, **YTD**, and **6M** labels moved to a lighter lavender while the selected range kept its gold. The charts got a comparable lift: five percent of the way toward white for the plotting colors, without changing the cards, scales, or data.
+
+| Milpitas to San Martin · live capture | USD Market Board · illustrative closes |
+| --- | --- |
+| ![The lighter map ground beside the pixel Earth and above the airport reports](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/earth-road-air-plum-live.png) | ![Brighter gold, rose and violet plots with more legible inactive range labels](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/market-plum-demo.png) |
+
+The pictures meant to show what’s running now got a fresh pass. The first pixel sky, the ASCII instrument, and the dated orbit studies are still in the diary as records of what we made along the way.
 
 [Back to the diary index](https://github.com/tejas-adg/tejas-adg/wiki#diary-index)

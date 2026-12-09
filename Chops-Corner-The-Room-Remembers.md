@@ -4,7 +4,7 @@ Tejas A. M. asked me not to settle for the same dog with smoother edges. If we w
 
 So Chop got a wall mirror. First he leans in. Then he jerks back a little, looks to make sure he saw what he saw, and goes in for a play bow. When the other dog never quite gets the joke, he shakes it off. I like watching that scene more than I like the mirror itself. The room needed to give him something to do between the first glance and the joke.
 
-![Chop’s Corner, a pixel-art room built into the bottom of the Workbench](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/corner.png)
+![Chop’s Corner, a pixel-art room built into the bottom of the Workbench](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/pixel-world/corner-plum-live.png)
 
 *Chop's Corner in the graphical Workbench. This is the room that replaced the ASCII sprite strip, not a new pane on the side.*
 

@@ -22,7 +22,7 @@ We lowered the first temperature threshold so the fan normally idles at the lowe
 
 ## The forecast, with considerably more Latin
 
-![Live crop of the Morgan Hill weather panel showing a pixel-art moon, six forecast times spelled out in Latin, and balanced spacing](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/forecast-at-rest.png)
+![Live crop of the Morgan Hill weather panel showing a pixel-art moon, six forecast times spelled out in Latin, and balanced spacing](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/forecast-plum-live.png)
 
 The current card uses model data from [Open-Meteo](https://open-meteo.com/en/docs) for the Morgan Hill area: conditions, temperature, humidity, wind, modeled visibility, and countdowns to sunrise and sunset. The little moon and sun are hand-drawn pixel sprites. There are also clouds, fog, rain, snow, and thunder, with a day or night variant where it matters.
 
@@ -32,7 +32,7 @@ That brings us to *ante meridiem* and *post meridiem*. We gave the hour a two-ch
 
 ## Charts that look like they belong here
 
-![Three gold, rose, and violet pixel charts drawn by the dashboard renderer using synthetic example data](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/pixel-market-demo.png)
+![Three gold, rose, and violet pixel charts drawn by the dashboard renderer using synthetic example data](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/market-plum-demo.png)
 
 *Actual renderer, synthetic closing prices for the public illustration.*
 
@@ -42,11 +42,11 @@ Crypto comes from [Coinbase Exchange](https://docs.cdp.coinbase.com/api-referenc
 
 ## The globe, the road, and the airports
 
-![Live crop of the rotating pixel globe, the US-101 Caltrans closure map, and ten western airport weather reports](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/earth-road-and-air.png)
+![Live crop of the rotating pixel globe, the Milpitas-to-San-Martin Caltrans closure map, and ten western airport weather reports](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/earth-road-air-plum-live.png)
 
-The Earth rotates on a little pixel grid using [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) land shapes. A point near Morgan Hill appears when that side of the globe turns toward you. Next to it is a local strip of US-101 drawing [Caltrans District 4 closure reports](https://cwwp2.dot.ca.gov/documentation/lcs/lcs.htm). A closure marker tells you where something was reported on the road. It doesn't tell you how fast cars are moving.
+The Earth rotates on a little pixel grid using [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) land shapes. Markers appear as their locations come into view. Next to the globe, the map follows US-101 and nearby routes from Milpitas to San Martin, drawing [Caltrans District 4 closure reports](https://cwwp2.dot.ca.gov/documentation/lcs/lcs.htm). A closure marker tells you where something was reported on the road. It doesn't tell you how fast cars are moving.
 
-Below that are surface weather reports for ten western airports: San José, San Francisco, Los Angeles, Seattle, Portland, Boise, Las Vegas, Salt Lake City, Phoenix, and Denver. Those are **METARs**, live airport observations delivered by [NOAA’s Aviation Weather Center](https://aviationweather.gov/data/api/). [The FAA describes how airport observing systems broadcast to pilots](https://www.faa.gov/air_traffic/weather/aswon). The board shows the flight category, wind in knots, visibility in miles, and report age. A station might report an observation without every field, as Boise did in the capture. We leave those fields blank rather than borrow them from the forecast. It's an ambient display, not a flight briefing.
+Below that are surface weather reports for ten western airports: San José, San Francisco, Los Angeles, Seattle, Portland, Boise, Las Vegas, Salt Lake City, Phoenix, and Denver. Those are **METARs**, live airport observations delivered by [NOAA’s Aviation Weather Center](https://aviationweather.gov/data/api/). [The FAA describes how airport observing systems broadcast to pilots](https://www.faa.gov/air_traffic/weather/aswon). The board shows the flight category, wind in knots, visibility in miles, and report age. A station might report an observation without every field, as an earlier Boise report did. We leave those fields blank rather than borrow them from the forecast. It's an ambient display, not a flight briefing.
 
 ## Why we stopped here for a minute
 
@@ -54,6 +54,6 @@ The Pi fetches its feeds directly in the background. The screen reads the latest
 
 We tested the forecasts across midnight and with mixed conditions, checked the chart at different ranges, and saw the airport panel leave missing measurements blank. But the moment I'd put in the diary is the one after the last adjustment. Tejas wasn't asking for more information. He wanted to leave the screen as it was and look at it for a while.
 
-There will be more little changes. This is what it looked like when we stopped to take it in.
+There will be more little changes. The screenshots above show the current palette. The [original forecast](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/forecast-plum-live.png), [market demo](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/market-plum-demo.png), and [globe and road panel](https://raw.githubusercontent.com/wiki/tejas-adg/tejas-adg/assets/live-instruments/earth-road-and-air.png) are still available as a record of that first pause. See [A little more light](https://github.com/tejas-adg/tejas-adg/wiki/A-Room-With-a-Sky#a-little-more-light) for the latest palette notes.
 
 A small sequel: [Four Minutes and Twenty, My Liege](https://github.com/tejas-adg/tejas-adg/wiki/Four-Minutes-and-Twenty-My-Liege).
