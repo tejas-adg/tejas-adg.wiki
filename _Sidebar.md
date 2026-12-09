@@ -1,4 +1,4 @@
-![Tejas’s Diary After Dark, in gold and violet](https://raw.githubusercontent.com/tejas-adg/tejas-adg/66bb9ffa9f869a7089f74c8b1e9527f355936a0c/assets/profile/wiki-after-dark.svg)
+![Tejas's Diary After Dark in Newsreader Italic, with Sunny in sunglasses](https://raw.githubusercontent.com/tejas-adg/tejas-adg/28fc9c35d3543a093a757c398fad829068f71ee2/assets/profile/wiki-sunny-after-dark.svg)
 
 **💜 Start here**  
 [Two hands, ten fingers](https://github.com/tejas-adg/tejas-adg/wiki#two-hands-ten-fingers) · [Diary index](https://github.com/tejas-adg/tejas-adg/wiki#diary-index)
