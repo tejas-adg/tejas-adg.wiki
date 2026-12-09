@@ -1,0 +1,32 @@
+[
+  {
+    "when": "2037-12-08T12:00:00+00:00",
+    "title": "TIGHT FAN",
+    "note": "Four planets in 16 degrees from Sun"
+  },
+  {
+    "when": "2029-03-27T12:00:00+00:00",
+    "title": "TWO PLANET PAIRS",
+    "note": "Mercury/Venus + Earth/Mars"
+  },
+  {
+    "when": "2045-05-02T12:00:00+00:00",
+    "title": "EARTH AND MARS / OPPOSITE SIDES",
+    "note": "Earth/Mars 180.0 degrees apart"
+  },
+  {
+    "when": "2049-08-01T12:00:00+00:00",
+    "title": "FOUR CORNERS",
+    "note": "Four planets spread around the Sun"
+  },
+  {
+    "when": "2036-08-25T12:00:00+00:00",
+    "title": "WIDEST CAMERA",
+    "note": "The widest view in this date sample"
+  },
+  {
+    "when": "2033-07-08T12:00:00+00:00",
+    "title": "CLOSEST CAMERA",
+    "note": "The tightest zoom without a tight fan"
+  }
+]
