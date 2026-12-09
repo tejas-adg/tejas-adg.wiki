@@ -48,6 +48,7 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 
 **Systems & Linux**
 
+- [Atelier OS: A Room to Make Things In](https://github.com/tejas-adg/tejas-adg/wiki/Atelier-OS-A-Room-to-Make-Things-In): the earlier vision behind the Shop, and what I hope it inspires.
 - [ChopPi After Dark](https://github.com/tejas-adg/tejas-adg/wiki/ChopPi-After-Dark): a boot lab, from power-on to punctuation.
 - [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation): the clock, math, and pixels behind the CHOP LAB dashboard.
 - [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas): a twinkling date gallery, Voyager 1, and Halley in 2061.

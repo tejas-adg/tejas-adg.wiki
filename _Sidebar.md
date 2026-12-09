@@ -17,6 +17,7 @@
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
 
 **🍓 Systems & Linux**
+- [Atelier OS: A Room to Make Things In](https://github.com/tejas-adg/tejas-adg/wiki/Atelier-OS-A-Room-to-Make-Things-In)
 - [ChopPi After Dark](https://github.com/tejas-adg/tejas-adg/wiki/ChopPi-After-Dark)
 - [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation)
 - [The Orbit Atlas](https://github.com/tejas-adg/tejas-adg/wiki/The-Orbit-Atlas)
