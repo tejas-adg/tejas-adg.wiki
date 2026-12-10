@@ -14,6 +14,7 @@
 - [Four Progress Bars You Can Read From the Couch](https://github.com/tejas-adg/tejas-adg/wiki/Four-Progress-Bars-You-Can-Read-From-the-Couch)
 
 **💛 The scrapbook**
+- [The Browser That Was Already There](https://github.com/tejas-adg/tejas-adg/wiki/The-Browser-That-Was-Already-There)
 - [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
 
