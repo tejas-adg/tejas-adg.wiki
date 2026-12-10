@@ -19,6 +19,7 @@
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
 
 **🍓 Systems & Linux**
+- [The Room Stays Lit](https://github.com/tejas-adg/tejas-adg/wiki/The-Room-Stays-Lit)
 - [Atelier OS: A Room to Make Things In](https://github.com/tejas-adg/tejas-adg/wiki/Atelier-OS-A-Room-to-Make-Things-In)
 - [ChopPi After Dark](https://github.com/tejas-adg/tejas-adg/wiki/ChopPi-After-Dark)
 - [A Solar System Made of Punctuation](https://github.com/tejas-adg/tejas-adg/wiki/A-Solar-System-Made-of-Punctuation)
