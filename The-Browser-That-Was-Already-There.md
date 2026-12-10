@@ -25,4 +25,12 @@ The HP is still with me. The last I knew, it still worked, but the original hard
 In 2007, I opened the browser that came with the computer to see what was out there. Now I'm opening the browser that came with my computer to put something of my own out there. I'd love to hear that old HP start up one more time and see what it makes of all this.
 
 
+## Before she had to say a word
+
+The first time I went to Shyla’s office, it wasn’t for anything dramatic. I talked in class. If my friends were talking, I joined in, and I wasn’t giving my teachers much of my attention. They kept trying with me because I think they could tell I was willing to listen. It took getting sent to her office for me to really hear it.
+
+What I remember is how she explained it. My teachers weren’t telling me I was a bad kid. They were asking me to notice what I was doing while they were trying to teach. I could do something about that.
+
+After that, I started catching the look on a teacher’s face a beat earlier. Before she had to say anything, I’d lean over to my friends: “Yo, yo, chill out, chill out.” It was usually the very conversation I’d just joined. I think of it now whenever I hear Jason Duval say “chill out” in a GTA VI reel. Apparently I’d been practising that line since school.
+
 [Back to Diary After Dark](https://github.com/tejas-adg/tejas-adg/wiki#diary-index)
