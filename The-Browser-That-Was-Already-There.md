@@ -8,7 +8,7 @@ I opened Internet Explorer because it was already there. When Chrome came along,
 
 Eventually I switched to Chrome like a lot of people did. Around tenth grade, it started to feel slow and draggy to me, so I tried Firefox for the first time. By then, figuring out how I wanted my computer to work was half the fun of using it.
 
-I joined CMR National Public School in eighth grade. By ninth, I was assistant secretary of the Cyber Club, and in tenth I became secretary. Being in the club meant I could already bring my laptop; by eleventh, I remember everyone being allowed to bring theirs. I especially want to thank **Sonia Martin**, my computer teacher, and **Shaila Purushotham**, my headmistress. I don't remember how that decision was made. I remember what it felt like to bring a computer I'd set up myself and have that be part of my school day.
+I joined CMR National Public School in eighth grade. By ninth, I was assistant secretary of the Cyber Club, and in tenth I became secretary. Being in the club meant I could already bring my laptop; by eleventh, I remember everyone being allowed to bring theirs. I especially want to thank **Sonia Martin**, my computer teacher, and **Shyla Purushotham**, my headmistress. I don't remember how that decision was made. I remember what it felt like to bring a computer I'd set up myself and have that be part of my school day.
 
 My HP was old by then, and I probably took more pride in its setup because of that. I remember the maroon lid, the chrome around the keyboard, and that wide 16:10 screen. It had FireWire, Ethernet, a phone jack for its own modem, and an HDMI port that still felt like a novelty to me. And tucked inside was a dedicated NVIDIA GPU with a number I remember very fondly: **16 CUDA cores**.
 
