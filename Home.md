@@ -44,6 +44,7 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 
 **Keeping a creative record**
 
+- [The Day Chop Waved Hello](https://github.com/tejas-adg/tejas-adg/wiki/The-Day-Chop-Waved-Hello): my first project announcement and the dog who opened the door.
 - [The Browser That Was Already There](https://github.com/tejas-adg/tejas-adg/wiki/The-Browser-That-Was-Already-There): from BSNL dial-up on a Vista laptop to making things for the web.
 - [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)

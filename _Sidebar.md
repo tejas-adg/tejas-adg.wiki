@@ -17,6 +17,7 @@
 - [Start here](https://github.com/tejas-adg/tejas-adg/wiki/Field-Notes)
 
 **💛 The scrapbook**
+- [The Day Chop Waved Hello](https://github.com/tejas-adg/tejas-adg/wiki/The-Day-Chop-Waved-Hello)
 - [The Browser That Was Already There](https://github.com/tejas-adg/tejas-adg/wiki/The-Browser-That-Was-Already-There)
 - [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
