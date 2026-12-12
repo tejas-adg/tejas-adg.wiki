@@ -51,3 +51,23 @@ A managed candidate is [AWS Elemental MediaLive motion graphics](https://docs.aw
 The local driver gets no chat or cloud commands. If the sparkle service drops, the wheels still answer to my controller, and the desk can keep recording. Nothing here needs to be ordered or deployed to prove the first clean stop in BeamNG.
 
 I'd build this room in layers. First the Xbox and the screens I already have. Then the capture path and a private rehearsal. The two Arks, the tower, the Studio, the whole wall of Vice City. That's the long version. The little black tower with the palm tree already started the story.
+
+## The revised cart: top chips, sensible capacity
+
+*December 12, 2026 · U.S. pricing snapshot, not an order*
+
+The fully loaded Mac above was the thought experiment. For the actual wishlist, keep the **top M5 Ultra (36-core CPU, 80-core GPU)**, but take the included **96 GB unified memory and 1 TB SSD**. [Apple's matching configuration](https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-96gb-memory-1tb-storage) comes to **$6,799**, down **$23,000** from the 512 GB / 16 TB version. No change to the chip.
+
+On the Windows side, keep the [Arachnid](https://www.originpc.com/configurator/arachnid/) with a Core Ultra 9 285K, liquid-cooled RTX 5090 32 GB, **64 GB DDR5-5600**, 2 TB fast boot SSD, 4 TB project SSD, and Corsair HX1200i 1,200 W Platinum. The builder showed **$11,508** on promotion. Its Windows 11 Pro option was unavailable in that configuration, so include **$199.99** for a [separate Pro license](https://www.microsoft.com/en-us/d/windows-11-pro/dg7gmgf0d8h4).
+
+| New item | Budget |
+| --- | ---: |
+| Mac Studio, top M5 Ultra, 96 GB / 1 TB | $6,799.00 |
+| Arachnid as configured | $11,508.00 |
+| Windows 11 Pro license allowance | $199.99 |
+| [Two 55-inch Odyssey Arks](https://www.samsung.com/us/monitors/gaming/55-inch-odyssey-ark-2nd-gen-4k-uhd-165hz-1ms-quantum-mini-led-curved-gaming-screen-sku-ls55cg970nnxgo/) | $5,399.98 |
+| [43-inch The Frame](https://www.samsung.com/us/lifestyle-tvs/the-frame/43-inch-the-frame-qled-4k-tv-ls03fa-sku-qn43ls03fafxza/) | $899.99 |
+| [Elgato 4K X](https://www.elgato.com/us/en/p/game-capture-4k-x) | $249.99 |
+| **Subtotal** | **$25,056.95** |
+
+The Acer, Xbox, Alienware, and the **Acer V277** already here don't go on the bill. The V277 name was verified over HDMI; the exact retail suffix is still unconfirmed. Furniture, mounts, shipping, tax, the controller lab, and AWS usage aren't in this subtotal.
