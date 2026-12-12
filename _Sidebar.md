@@ -16,7 +16,7 @@
 - [Four Machines, One Night in Vice City](https://github.com/tejas-adg/tejas-adg/wiki/Four-Machines-One-Night-in-Vice-City)
 - [The Tower We Could Build Ourselves](https://github.com/tejas-adg/tejas-adg/wiki/The-Tower-We-Could-Build-Ourselves)
 
-**Field Notes**
+**📓 Field Notes**
 - [Start here](https://github.com/tejas-adg/tejas-adg/wiki/Field-Notes)
 
 **💛 The scrapbook**
@@ -25,7 +25,7 @@
 - [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
 
-**Shower Thoughts**
+**🫧 Shower Thoughts**
 - [Does the Shampoo Runoff Count?](https://github.com/tejas-adg/tejas-adg/wiki/Does-the-Shampoo-Runoff-Count)
 
 **🍓 Systems & Linux**
