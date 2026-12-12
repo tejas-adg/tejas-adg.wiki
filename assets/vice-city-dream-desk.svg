@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Dream desk, front wall and left return</title>
+<desc id="desc">A not-to-scale room plan in dusk violet and gold. Two upright 55-inch Odyssey Ark 2nd Gen displays flank a central 32-inch Alienware with a smaller 1080p 75 Hz ChopPi display above. The adjoining left wall carries a separate landscape 43-inch Frame above an upright Xbox Series X. An Acer laptop, silver Mac Studio and Origin Arachnid tower sit along the main desk.</desc>
+<defs>
+  <linearGradient id="back" x2="0" y2="1"><stop stop-color="#100e1b"/><stop offset="1" stop-color="#1a142a"/></linearGradient>
+  <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#25193c"/><stop offset=".65" stop-color="#332148"/><stop offset="1" stop-color="#20152c"/></linearGradient>
+  <linearGradient id="side" x2="1" y2=".4"><stop stop-color="#161221"/><stop offset="1" stop-color="#2e2043"/></linearGradient>
+  <linearGradient id="screen" x2=".7" y2="1"><stop stop-color="#231f4c"/><stop offset="1" stop-color="#100e23"/></linearGradient>
+  <linearGradient id="warm" x2="0" y2="1"><stop stop-color="#31234b"/><stop offset="1" stop-color="#181526"/></linearGradient>
+  <linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#eee8f0"/><stop offset="1" stop-color="#878397"/></linearGradient>
+  <radialGradient id="haze"><stop stop-color="#76539a" stop-opacity=".54"/><stop offset="1" stop-color="#48345d" stop-opacity="0"/></radialGradient>
+  <pattern id="pin" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#9d82bd" opacity=".44"/></pattern>
+  <style>
+  text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+  .serif{font-family:Georgia,'Times New Roman',serif}
+  .eyebrow{font-weight:700;font-size:14px;letter-spacing:3px;fill:#e8bd7d}
+  .wall-label{font-weight:700;font-size:12px;letter-spacing:2.4px;fill:#b5a3cd}
+  .cap{font-weight:650;font-size:16px;fill:#f5dfb8}
+  .fine{font-size:13px;fill:#c0b1d0}
+  .micro{font-size:10px;font-weight:700;letter-spacing:1.15px;fill:#c0b1d0}
+  .guide{fill:none;stroke:#d6aa77;stroke-width:1;stroke-opacity:.64}
+  .dark-edge{stroke:#746087;stroke-width:2}
+  .salmon{stroke:#e59cc0;fill:none}
+  .gold{stroke:#ebbc81;fill:none}
+  </style>
+</defs>
+<rect width="1600" height="1000" fill="#100d19"/>
+<rect x="16" y="16" width="1568" height="968" rx="31" fill="url(#back)" stroke="#554366"/>
+<text x="70" y="70" class="eyebrow">FIELD NOTES / STUDIO CONCEPT</text>
+<text x="67" y="141" class="serif" font-size="67" fill="#f5e6cf">Four machines, one night</text>
+<text x="70" y="181" font-size="18" fill="#bfb0ce">A Vice City desk study: one front wall, one left return, and a little sky above the work.</text>
+<path d="M1283 107h242" stroke="#61466f"/><text x="1524" y="90" text-anchor="end" class="eyebrow">ILLUSTRATIVE ONLY</text><text x="1524" y="135" text-anchor="end" class="fine">Intended layout · not to scale</text>
+<g>
+  <rect x="66" y="221" width="1468" height="548" rx="22" fill="#171221" stroke="#56446a"/>
+  <path d="M67 270L384 223h1126q23 0 23 23v417l-1149-2L67 622z" fill="url(#wall)"/>
+  <path d="M67 270l317-47v438L67 622z" fill="url(#side)"/>
+  <ellipse cx="920" cy="490" rx="657" ry="260" fill="url(#haze)"/>
+  <path d="M67 622l317 39h1149v85q0 22-22 22H89q-22 0-22-22z" fill="#20182b"/>
+  <path d="M384 223v438M67 622l317 39h1149" stroke="#735583" stroke-opacity=".8"/>
+  <path d="M384 661l-165 107m327-107L456 768m262-107l-23 107m201-107l51 107m126-107l123 107m56-107l195 107" stroke="#765882" stroke-opacity=".26"/>
+  <text x="97" y="298" class="wall-label">01 / LEFT RETURN</text>
+  <text x="419" y="253" class="wall-label">02 / FRONT WALL</text>
+  <path d="M420 269h1020" stroke="#ab7caa" stroke-opacity=".25"/>
+  <path d="M417 535h1084" stroke="#dd975f" stroke-opacity=".16" stroke-width="24"/>
+</g>
+
+<!-- The left-wall display is a separate landscape TV, drawn on the room's return plane. -->
+<g>
+  <path d="M108 362l227-40v140l-227 20z" fill="#0e0c16" opacity=".65" transform="translate(5 6)"/>
+  <path d="M108 350l227-38v143l-227 21z" fill="#20192a" stroke="#dfad79" stroke-width="3"/>
+  <path d="M119 359l205-34v119l-205 19z" fill="url(#warm)"/>
+  <path d="M119 447l72-42 29 11 47-31 57 15v44l-205 19z" fill="#5b426c"/>
+  <path d="M119 455l83-14 53-19 69 12v10l-205 19z" fill="#241d37"/>
+  <circle cx="248" cy="372" r="18" fill="#e9ba83"/>
+  <path d="M119 449l83-36 23 11 44-26 55 17" stroke="#f3c89a" opacity=".4" fill="none"/>
+  <path d="M121 494l165-15" class="guide"/>
+  <text x="118" y="518" class="cap">43″ Samsung The Frame</text>
+  <text x="119" y="540" class="fine">Landscape · separate left wall</text>
+</g>
+
+<!-- Main desk support, shown under equipment. -->
+<g>
+  <path d="M397 625h1110v33H397z" fill="#2a1d39"/>
+  <path d="M397 602h1110l-17 29H388z" fill="#725676" stroke="#ae8794" stroke-width="1.2"/>
+  <path d="M388 631h1102v20H388z" fill="#271d32" stroke="#634965"/>
+  <path d="M438 651h14v77h-14zm990 0h14v77h-14z" fill="#644d6f"/>
+  <path d="M445 728h30m953 0h31" stroke="#8b6e92" stroke-width="3" stroke-linecap="round"/>
+  <path d="M440 650h1010" stroke="#e1a677" stroke-opacity=".31"/>
+</g>
+
+<!-- Left Ark, central stack, and right Ark. -->
+<g>
+  <path d="M664 564v38m-49 6h118m477-44v38m-49 6h118" fill="none" stroke="#8b789e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M620 587h88m458 0h88" stroke="#a285a4" stroke-opacity=".34" stroke-width="5" stroke-linecap="round"/>
+  <path d="M572 564V341q0-19 18-26l51-19q22-9 43 0l59 19q19 7 19 26v223z" fill="#120f20" stroke="#a38bb4" stroke-width="2.5"/>
+  <path d="M582 554V344q0-14 16-21l48-17q16-7 34 0l57 19q15 5 15 19v210z" fill="url(#screen)"/>
+  <path d="M583 346q2-11 16-18l47-17q17-8 33 0l56 19q13 4 16 15" class="gold" opacity=".58"/>
+  <path d="M604 370h106m-106 9h79" stroke="#ab92c1" stroke-width="2" opacity=".54"/>
+  <rect x="601" y="400" width="131" height="116" rx="5" fill="url(#pin)" stroke="#725498"/>
+  <path d="M609 488l25-32 15 10 24-37 19 28 15-18 17 15" class="salmon" stroke-width="3"/>
+  <circle cx="673" cy="429" r="4" fill="#f4bf85"/>
+  <path d="M605 531h85m-85 8h66" stroke="#8f79aa" stroke-width="1"/>
+  <path d="M1120 564V341q0-19 18-26l53-19q21-9 42 0l58 19q19 7 19 26v223z" fill="#120f20" stroke="#a38bb4" stroke-width="2.5"/>
+  <path d="M1130 554V344q0-14 16-21l48-17q16-7 34 0l57 19q15 5 15 19v210z" fill="url(#screen)"/>
+  <path d="M1131 346q2-11 16-18l47-17q17-8 33 0l56 19q13 4 16 15" class="gold" opacity=".58"/>
+  <circle cx="1215" cy="426" r="57" fill="url(#pin)" stroke="#73598d"/>
+  <circle cx="1215" cy="426" r="37" class="gold" opacity=".66"/>
+  <ellipse cx="1215" cy="426" rx="49" ry="22" class="salmon" opacity=".8" transform="rotate(-27 1215 426)"/>
+  <circle cx="1236" cy="393" r="5" fill="#ebbc81"/>
+  <path d="M1156 507h112m-112 10h81m-81 10h100" stroke="#9a7eb4" stroke-width="2" opacity=".64"/>
+  <text x="668" y="282" text-anchor="middle" class="cap">55″ Odyssey Ark · 2nd Gen</text>
+  <text x="1216" y="282" text-anchor="middle" class="cap">55″ Odyssey Ark · 2nd Gen</text>
+  <rect x="607" y="569" width="118" height="22" rx="11" fill="#241a35" stroke="#675279"/><text x="666" y="584" text-anchor="middle" class="micro">COCKPIT MODE</text>
+  <rect x="1157" y="569" width="118" height="22" rx="11" fill="#241a35" stroke="#675279"/><text x="1216" y="584" text-anchor="middle" class="micro">COCKPIT MODE</text>
+
+  <path d="M938 559v37m-55 9h110" fill="none" stroke="#a28ab6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M938 420v19" stroke="#6d5b80" stroke-width="7"/>
+  <rect x="831" y="321" width="214" height="109" rx="8" fill="#100e1b" stroke="#cb9abf" stroke-width="2"/>
+  <rect x="839" y="329" width="198" height="92" rx="4" fill="url(#warm)"/>
+  <path d="M900 331v88m-59-38h194" stroke="#735e93" opacity=".7"/>
+  <circle cx="966" cy="379" r="29" fill="#34314f" stroke="#bb8dc9"/><path d="M966 350a29 29 0 0 0 0 58q23-13 17-35z" fill="#9d7fb8"/>
+  <path d="M851 345h35m-35 10h30m-30 10h39m-39 29h25m-25 9h35" stroke="#cca67c" opacity=".7" stroke-width="2"/>
+  <path d="M965 335v8m-41 16v8m68 31v8m-60-13v8m83-53v8" stroke="#daa874" opacity=".65"/>
+  <text x="938" y="304" text-anchor="middle" class="cap">ChopPi · 1080p / 75 Hz</text>
+  <text x="938" y="452" text-anchor="middle" class="micro">TOP DISPLAY · SIZE UNMEASURED</text>
+  <rect x="825" y="457" width="226" height="127" rx="9" fill="#100e1b" stroke="#a285b2" stroke-width="2"/>
+  <rect x="833" y="465" width="210" height="111" rx="4" fill="url(#screen)"/>
+  <path d="M842 519q25-43 49 0t49 0t50 0t45 0" class="salmon" stroke-width="3" opacity=".86"/>
+  <path d="M842 519q25-25 49 0t49 0t50 0t45 0" class="gold" stroke-width="1.4" opacity=".8"/>
+  <circle cx="938" cy="580" r="2" fill="#f3c991"/>
+  <text x="938" y="601" text-anchor="middle" class="cap">32″ Alienware</text>
+</g>
+
+<!-- Hardware and separate Xbox display plinth. -->
+<g>
+  <path d="M130 690l72-15 89 15-73 19z" fill="#674e70" stroke="#9a729b"/>
+  <path d="M130 690l88 19v27l-88-19z" fill="#302439" stroke="#674e70"/>
+  <path d="M218 709l73-19v27l-73 19z" fill="#44304e" stroke="#674e70"/>
+  <path d="M176 612l37-9 31 10-35 10z" fill="#4e4459" stroke="#87788d"/>
+  <path d="M176 612l33 11v77l-33-11z" fill="#191720" stroke="#87788d"/>
+  <path d="M209 623l35-10v77l-35 10z" fill="#302836" stroke="#87788d"/>
+  <path d="M183 614l29-7 22 7-26 8z" fill="#221d2a"/>
+  <circle cx="187" cy="632" r="3" fill="#b0d18b"/>
+  <path d="M251 648h56" class="guide"/><text x="310" y="653" class="cap">Xbox Series X</text>
+  <text x="310" y="675" class="fine">Upright display</text>
+  <path d="M461 578l-7-54h83l9 54z" fill="#181626" stroke="#a488ad" stroke-width="1.7"/>
+  <path d="M466 573l-6-43h72l7 43z" fill="url(#screen)"/>
+  <path d="M469 560l19-9 17 3 15-15 8 8" class="salmon" stroke-width="1.8"/>
+  <path d="M461 578h85l24 13-105 6-19-7z" fill="#786082" stroke="#9c7b9c"/>
+  <path d="M466 584h73l13 6-84 3z" fill="#403249"/>
+  <path d="M509 650v39h-33" class="guide"/>
+  <text x="475" y="707" class="cap">Acer laptop</text>
+  <path d="M1047 582l64-9 30 9-64 10z" fill="#d5cddd" stroke="#eee2e5"/>
+  <path d="M1047 582l30 10v17l-30-9z" fill="#8f879a"/>
+  <path d="M1077 592l64-10v18l-64 9z" fill="url(#chrome)" stroke="#b0a1b5"/>
+  <circle cx="1130" cy="597" r="1.5" fill="#2c2239"/>
+  <path d="M1096 651v39h-38" class="guide"/>
+  <text x="1057" y="707" class="cap">Mac Studio</text>
+  <path d="M1385 447l41-14 45 13-42 15z" fill="#41334e" stroke="#9f81aa" stroke-width="1.5"/>
+  <path d="M1385 447l44 14v145l-44-14z" fill="#292033" stroke="#9f81aa" stroke-width="1.5"/>
+  <path d="M1429 461l42-15v145l-42 15z" fill="#160f22" stroke="#9f81aa" stroke-width="1.5"/>
+  <path d="M1393 457l28 9v113l-28-9z" fill="url(#pin)" stroke="#665177"/>
+  <ellipse cx="1450" cy="486" rx="12" ry="14" class="salmon" stroke-width="2.1"/>
+  <ellipse cx="1450" cy="521" rx="12" ry="14" class="gold" stroke-width="2.1"/>
+  <ellipse cx="1450" cy="556" rx="12" ry="14" class="salmon" stroke-width="2.1"/>
+  <circle cx="1450" cy="581" r="2.8" fill="#eac287"/>
+  <path d="M1428 652v37h-49" class="guide"/>
+  <text x="1376" y="707" class="cap">Origin Arachnid</text>
+  <text x="1376" y="727" class="fine">Tower</text>
+</g>
+<path d="M70 816h1460" stroke="#674d74"/>
+<g transform="translate(72 856)">
+  <circle r="13" fill="#33233e" stroke="#a67c9c"/><text y="4" text-anchor="middle" class="micro">01</text>
+  <text x="30" y="5" class="cap">The left return is its own wall.</text>
+  <text x="30" y="31" class="fine">The landscape Frame and upright console stay separate from the work displays.</text>
+</g>
+<g transform="translate(841 856)">
+  <circle r="13" fill="#33233e" stroke="#a67c9c"/><text y="4" text-anchor="middle" class="micro">02</text>
+  <text x="30" y="5" class="cap">The work stays centered.</text>
+  <text x="30" y="31" class="fine">Alienware below, ChopPi above, matching upright Arks on the flanks.</text>
+</g>
+<path d="M70 927h1460" stroke="#674d74" stroke-opacity=".6"/>
+<text x="71" y="952" class="micro">DISPLAY PLACEMENT STUDY</text>
+<text x="1528" y="952" text-anchor="end" class="micro">MEASURE WALLS, STANDS, AND CLEARANCES BEFORE PLACEMENT</text>
+</svg>

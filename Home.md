@@ -40,6 +40,7 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 **Building tools for the screen**
 
 - [The Last Inch of the Brake Pedal](https://github.com/tejas-adg/tejas-adg/wiki/The-Last-Inch-of-the-Brake-Pedal): a BeamNG braking lab and a local co-driver for a slow Vice City stream.
+- [Four Machines, One Night in Vice City](https://github.com/tejas-adg/tejas-adg/wiki/Four-Machines-One-Night-in-Vice-City): the dream desk, the left-wall gallery, and a broadcast that leaves from the cloud.
 - [Afterglow Outside the Window](https://github.com/tejas-adg/tejas-adg/wiki/Afterglow-Outside-the-Window)
 - [Four Progress Bars You Can Read From the Couch](https://github.com/tejas-adg/tejas-adg/wiki/Four-Progress-Bars-You-Can-Read-From-the-Couch)
 
