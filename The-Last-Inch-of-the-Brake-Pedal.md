@@ -190,3 +190,53 @@ Begin with the regular third-person view. Use daylight, a low speed cap and a qu
 | Frame age and 95th-percentile response time | Did the loop stay responsive when the picture got unfamiliar? |
 
 I'd set and publish pass criteria on the development games before seeing the held-out routes, and report the number of completed runs, contacts, interventions and failures side by side. A successful Forza test would show useful transfer to **one more game**, not that every virtual world is solved. If it recognizes the road but brakes badly, we have learned something more valuable than a victory clip: the perception transferred, but the control response did not. The longer-term win is a co-driver that can find its feet somewhere new and hand me the controls when it can't.
+
+
+## The co-driver's two kinds of intelligence
+
+*Long-range research direction. Begin these measurements as soon as the first BeamNG run is repeatable. Expand to more worlds only after the earlier gates are met. No production or road-use claim.*
+
+A fast lap is one kind of competence. Pulling an articulated truck into a tight bay without clipping a curb, or getting a loaded rig unstuck without digging it deeper, is another. I want to see which decisions survive a change of game, camera, and vehicle, and which ones have to be learned again.
+
+| Private test ladder | What the test actually rewards |
+| --- | --- |
+| **BeamNG, GTA V and GTA VI** | Separate seeing from driving. Prove slow starts, repeatable stops, route following and clean handoff in BeamNG first. Carry those checks through each Story Mode or authorized simulator test before attempting cinematic views. |
+| **Forza Horizon, held out first** | Freeze the model and rules before the first scored run, as described above. Use it to test transfer to unfamiliar roads and handling, not to chase a leaderboard time. If we later adapt on Forza, preserve the original result and hold out another game or set of scenarios. |
+| **Euro Truck Simulator 2** | Plan an approach to a loading bay, allow room for trailer swing, reverse through a turn, and stop at a precise mark. Track clearance errors and docking attempts, not speed. |
+| **MudRunner and SnowRunner** | Pick a line through low grip and uneven ground, account for load and slope, and recognize when to stop, back out or rethink a route. Score recovery, cargo loss and unnecessary wheelspin, not just arrival time. |
+
+These are candidates, not a permission list. Separate data used to learn from runs used to grade the result. Keep all training and testing private, with no multiplayer, competitive progression, or leaderboard automation. Publish only eligible gameplay clips and engineering findings, not datasets, game assets, weights or automation tools.
+
+### Navigation decides where; motion decides how
+
+**Navigation intelligence** takes a goal plus what the system knows about its position, road connections and uncertainty. Its output should be something I can read back: *the next useful waypoint is the second opening on the left; the first is blocked; I'm not yet sure this is the right street.* Measure wrong turns, progress, and whether it changes its mind when the evidence changes.
+
+**Control and motion intelligence** takes the intended path and the current vehicle state. It decides how to follow that path or stop: *I'm closing too fast, I have less grip than before, and the same pedal input won't stop me at the same place.* Score stop error, jerk, clearance and handoff time. The model need not be an LLM. Start with an inspectable controller and compare it with any learned policy. Give navigation a way to say *unknown*, rather than converting a guess straight into steering.
+
+### What actually made it brake?
+
+Start with matched simulator scenes. Show a wall across the path, then move the same wall off to the side with the car at the same speed. Test the same path with and without an obstacle, and test identical apparent distance at different closing speeds. For navigation, keep the street the same and change only the goal waypoint, or block one branch without changing the destination. These comparisons help tell a road cue from a coincidence such as a shadow.
+
+If the system exposes named signals, log them first: estimated closing speed, obstacle overlap with the planned path, confidence, requested deceleration, and final brake output. In **offline replay**, change one named input at a time or swap its value between two matched runs while holding the rest fixed. Does the brake request change as expected? Does it stay unchanged when an irrelevant feature changes? Repeat across views, vehicles and unfamiliar roads, and report failed explanations. A logged correlation is a clue; a controlled intervention gives stronger evidence that a signal actually mattered.
+
+For a learned model, the useful clue is usually a pattern of **activations during that run**, not a single magic weight. Weights are the stored parameters; activations are the signals flowing through them for a given scene. In an offline copy, compare matched activations, temporarily mask a candidate feature, or substitute a matched activation from the counterpart run. Include sham interventions and matched controls; patches can create unnatural states, and results depend on the test setup. [Activation-patching methodology](https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html) is a starting reference, not proof that an LLM method transfers unchanged to driving.
+
+**The engineering choice I'd make:** use those interventions to understand the model. For intentional braking inside the simulator, use an explicit, testable stop request or human override outside the learned model. Never make a critical stop depend on reproducing a hidden activation. Keep a record of what it saw, what it asked for, what the separate controller did, and which authority had control. That's the part I'd want to be able to explain frame by frame.
+
+### Publication and permissions are separate gates
+
+A gameplay video policy answers *what can I post?* It does not necessarily answer *can I use game material for model development, or automate inputs in this mode?* Keeping it private does not change that distinction. Before any title enters the training or active-control ladder, check the exact edition, platform, mode and intended use. Where written terms do not clearly cover the experiment, use self-authored simulator scenes instead, or seek written scope from the rights holder before proceeding. No permissions are claimed here.
+
+- [SCS's content-sharing license](https://eurotrucksimulator2.com/ets2_content_sharing_licence.pdf) covers eligible footage captured by owners of a lawful copy, subject to its terms. [Focus's console creative-content rules](https://www.focus-entmt.com/en/eula/consoles) allow qualifying commentary and impose attribution and other limits. Recheck the actual MudRunner or SnowRunner platform license; neither policy settles private training or automated play by itself.
+- [Forza's code of conduct](https://support.forza.net/hc/en-us/articles/360035563914-Forza-Code-of-Conduct) and [Xbox content rules](https://www.xbox.com/en-US/developers/rules) are separate checks. Do not use competitive, connected-reward, or public modes for automation. Hold the Forza input test if the terms do not clearly allow the exact offline setup; don't infer permission from the fact that inputs look like a controller.
+- [Rockstar's footage policy](https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material) is conditional. [Take-Two's terms, section 2.3](https://www.take2games.com/legal/en-US/) explicitly restrict using its content to develop or train tools covered by its definition of generative AI. Do not assume a controller-only experiment is approved or that this clause covers every classifier the same way. Keep Rockstar content out of training unless the exact use is cleared. For any published clip, clear or mute licensed soundtrack material, credit the game, avoid standalone cinematics where prohibited, and check separate terms for monetization or studio promotion.
+
+### A driver aid should make it easier to stop
+
+The public-transport idea is a separate research program, not the next port of the game controller. I'd start with **non-actuating support** in a depot simulator: help a driver anticipate a difficult maneuver or plan a safe break, show uncertainty, and measure whether the alert reduces workload or just adds another thing to think about. A late-night city bus and a long-distance coach have different conditions and operating rules. Work with drivers, operators, safety specialists and labor representatives on when a warning helps and what should never be inferred about an individual from a noisy signal.
+
+The aviation idea sometimes called *get-there-itis* is the pressure to finish because the destination is close. An aid should make it easier to stop and get relief, not reassure a fatigued driver that they can stretch the last ten minutes. Where it applies, [49 CFR 392.3](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-392/subpart-A/section-392.3) bars unsafe commercial operation due to fatigue. An alert doesn't replace rest, operating rules, or the driver's judgment.
+
+No public-road or passenger testing based on game performance. Any move toward vehicle control would require an authorized partner, a separately engineered safety system, a defined operating envelope, independent verification and a formal safety case, plus applicable regulatory review. Human authority, independent safety functions, false alarms and failure behavior all need evidence, not a demo. [NHTSA's automation overview](https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety) and [California DMV's testing and deployment program](https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/) distinguish assistance from automated driving and show why the applicable pathway depends on the function and vehicle. Aviation stays outside this roadmap; it would need its own review and certification.
+
+The part worth carrying out of the game is the habit of proving what made a decision, knowing when the answer is uncertain, and leaving the human a clear way to say stop.
