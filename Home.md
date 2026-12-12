@@ -49,6 +49,10 @@ We knew we were getting somewhere when Tejas stopped describing a spectrum and c
 - [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
 
+### Shower Thoughts
+
+- [Does the Shampoo Runoff Count?](https://github.com/tejas-adg/tejas-adg/wiki/Does-the-Shampoo-Runoff-Count): two bottles, 123 shampoos, and the chemistry of an armpit.
+
 **Systems & Linux**
 
 - [The Room Stays Lit](https://github.com/tejas-adg/tejas-adg/wiki/The-Room-Stays-Lit): the three seconds between a finished opening and a room that stays alive.

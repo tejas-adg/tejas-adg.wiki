@@ -22,6 +22,9 @@
 - [The Launch That Became a Scrapbook](https://github.com/tejas-adg/tejas-adg/wiki/The-Launch-That-Became-a-Scrapbook)
 - [A Glow I Could Make Twice](https://github.com/tejas-adg/tejas-adg/wiki/A-Glow-I-Could-Make-Twice)
 
+**Shower Thoughts**
+- [Does the Shampoo Runoff Count?](https://github.com/tejas-adg/tejas-adg/wiki/Does-the-Shampoo-Runoff-Count)
+
 **🍓 Systems & Linux**
 - [The Room Stays Lit](https://github.com/tejas-adg/tejas-adg/wiki/The-Room-Stays-Lit)
 - [Atelier OS: A Room to Make Things In](https://github.com/tejas-adg/tejas-adg/wiki/Atelier-OS-A-Room-to-Make-Things-In)
