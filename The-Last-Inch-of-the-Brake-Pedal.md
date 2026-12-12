@@ -61,3 +61,79 @@ The show has its own track: violet-and-gold chat cards, a little glow for a Supe
 There is no route from chat to the controller. If AWS or the chat feed goes down, the sparkles go dark; the driver and local recording don't care. If the streaming platform goes down too, the local recording can continue.
 
 The first clip I'd publish isn't a trailer. It's one slow lap, one good stop, and a hand back to me, all without a cut.
+
+
+## The desk decisions, in order
+
+*December 12, 2026. This appendix records the working choices; prices are snapshots in U.S. dollars, before tax and shipping. Nothing was ordered. The earlier maxed-out Mac spec is the starting thought experiment, not the current configuration.*
+
+### 1. From the Arachnid to a parts-built tower
+
+The [dream desk sketch](Four-Machines-One-Night-in-Vice-City) started with an ORIGIN Arachnid and a fully optioned Mac Studio. The Series X, portable Acer, Alienware, and upper Acer V277 are already here. The two portrait Odyssey Ark displays and The Frame are part of the room plan, not required for the first stream.
+
+- **ORIGIN benchmark:** $11,508 for the configured Arachnid, or **$11,707.99** with the separate Windows 11 Pro allowance. Core Ultra 9 285K, factory-liquid RTX 5090 32 GB, 64 GB DDR5, 2 TB boot and 4 TB project storage, and the builder's Corsair HX1200i. This is the earlier promotion quote, not today's checkout price.
+- **DIY brief:** Keep the Ultra 9, a liquid 5090, 64 GB in two sticks, 6 TB across two SSDs, and Windows 11 Pro. Pull forward the parts that can survive several rebuilds: the roomy black **Corsair 9000D RGB AIRFLOW** and the **Seasonic PRIME TX-1600 ATX 3.1**, with its [12-year warranty and native 12V-2×6 cable](https://seasonic.com/atx3-prime-tx/). The case can take a second **Mini-ITX** system with its own small PSU, not a second full-size board. That's future room, not another system to buy today.
+
+| DIY part | Saved choice | Listed price |
+| --- | --- | ---: |
+| CPU | Intel Core Ultra 9 285K | $629.99 |
+| Board | ASUS ROG Maximus Z890 Hero | $496.26 |
+| GPU | MSI RTX 5090 SUPRIM LIQUID SOC 32 GB | $7,199.99 |
+| RAM | Corsair Vengeance RGB, 64 GB (2 × 32 GB), DDR5-5600 CL40 | $1,039.99 |
+| Boot SSD | Samsung 9100 PRO 2 TB, PCIe 5.0 | $379.99 |
+| Project SSD | Samsung 990 PRO 4 TB, PCIe 4.0 | $699.99 |
+| Power | Seasonic PRIME TX-1600 ATX 3.1 | $559.99 |
+| OS | Windows 11 Pro retail USB | $198.99 |
+| | Newegg Builder discounts at the time | −$30.00 |
+| | **[Newegg Build List](https://newegg.io/6c2a350)** | **$11,175.19** |
+| Case | [Corsair 9000D RGB AIRFLOW, black](https://www.corsair.com/us/en/p/pc-cases/cc-9011273-ww/9000d-rgb-airflow-super-full-tower-pc-case-cc-9011273-ww) | $519.99 |
+| CPU cooler | [ARCTIC Liquid Freezer III Pro 360 A-RGB](https://www.newegg.com/p/2YM-004H-00079), separately listed | $169.98 |
+| | **DIY tower estimate** | **$11,865.16** |
+
+The MSI saved **$300** against the initial Gigabyte liquid 5090. The whole DIY tower still came in **$157.17 above** ORIGIN plus Pro. At those other prices the GPU would need to be **$7,042.82** to tie. The memory entry is a price placeholder; I'd recheck a board-validated 64 GB DDR5-6400 CL32 kit instead of paying four figures for 5600 CL40. We saved the list rather than loading a Newegg cart. Newegg was out of the black 9000D, so one case was staged in Corsair's cart without checkout. The public link goes to the case itself.
+
+Keep the GPU's sealed cooler and an independent ARCTIC CPU loop for the first build. The [independent ARCTIC Pro test](https://www.tomshardware.com/pc-components/liquid-cooling/arctic-liquid-freezer-iii-pro-review/2) makes a better case for that choice than filling every radiator slot. If custom plumbing becomes its own project later, [Corsair Hydro X](https://help.corsair.com/hc/en-us/sections/360004037552-Custom-Liquid-Cooling-Hydro-X-Series) is a reasonable starting ecosystem. For EK, check spares and who actually handles the warranty for that part; [LM TEK took over EK brand operations](https://www.ekwb.com/news/ek-brand-transition-lm-tek-d-o-o-the-home-of-ek-brand-takes-over-operations/). See [The Tower We Could Build Ourselves](The-Tower-We-Could-Build-Ourselves) for the slot map, fit checks, and the full parts reasoning.
+
+### 2. Buy breadth first; capture on the Acer first
+
+The original $29,799 Mac was a top chip with maxed memory and storage. The working pick is the [36-core CPU / 80-core GPU M5 Ultra](https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-96gb-memory-1tb-storage), keeping the included **96 GB and 1 TB**, quoted at **$6,799**. That's $23,000 below the maxed configuration and **$5,066.16 less up front** than the DIY tower at the recorded prices. Buying both later at the same prices wouldn't change the combined cost.
+
+**Mac first** opens up Xcode, the iPhone/iPad share-sheet project, and a separate editing desk. The 1 TB internal drive is a reason to plan external SSD space for active projects, not a reason to buy 16 TB from day one. **Tower first** would make sense if the Acer cannot run BeamNG, OBS, and the local co-driver together without missed frames or late inputs at the settings I want. The 5090 brings CUDA headroom and replaceable parts; it doesn't open a new platform. The first purchase in this comparison buys a new capability rather than an unmeasured reduction in rendering time.
+
+The [Elgato 4K X](https://www.elgato.com/us/en/p/game-capture-4k-x) was budgeted at **$249.99**, not purchased. The Series X sends HDR10 to its HDMI input. HDMI passthrough keeps HDR10 on the Alienware, while USB sends the capture feed to a computer. [Elgato says the 4K X tone-maps that USB feed to SDR before it reaches a Mac](https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates). So the **Windows Acer is the starting capture host**. It can use a supported Windows HDR mode for a local master; the Mac can edit the file later. HDR gameplay, HDR recording, and HDR delivery to viewers are three separate choices.
+
+### 3. A little facecam, a little soft light
+
+| Option | Observed price | Why it stayed or went |
+| --- | ---: | --- |
+| [Elgato Facecam Neo](https://www.elgato.com/us/en/p/facecam-neo) | $39.99 listed; retailer checkout not verified at that price | **Selected.** 1080p60 is plenty for the corner of a gameplay scene. |
+| [Logitech StreamCam](https://www.logitech.com/en-us/shop/p/streamcam.960-001281) | $99.99 listed | Same 1080p60 target, $60 above the Neo listing. [C922](https://www.logitech.com/en-us/shop/p/c922-pro-stream-webcam) does 60 fps at 720p, so it misses the full-HD floor. |
+| [Logitech MX Brio](https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam.960-001554) | $169.99 listed | 4K30 or 1080p60. Better fit if the camera often fills the picture. |
+| [Elgato Facecam 4K](https://www.elgato.com/us/en/p/facecam-4k) | $199.99 listed | 4K60 over USB 3 in MJPEG; [HDR camera modes top out at 30 fps](https://help.elgato.com/hc/en-us/articles/37611351550609-Elgato-Facecam-4K-Technical-Specifications). Detail for full-screen camera shots and crops, not a requirement for the first stream. |
+| [Logitech Litra Glow](https://www.bestbuy.com/product/p/6493239) | $59.99 listed | A compact diffused panel; the lower-cost light option. |
+| [Elgato Key Light Neo](https://www.elgato.com/us/en/p/key-light-neo-black) | $89.99 listed | **Selected.** Brighter on a [5 V / 3 A supply](https://help.elgato.com/hc/en-us/articles/25946490270477-Elgato-Key-Light-Neo-Brightness-Information) and matches the Neo camera setup. |
+
+The **Facecam Neo + Key Light Neo** total is **$129.98 at listed prices**, about **$379.97** with the 4K X. Elgato directs webcam shoppers to a retailer; one direct checkout for the pair wasn't confirmed. Start with the light just above eye level and off to one side. It can sit somewhere other than the top of the display, which matters on a tall stack. Or try a lamp bounced off a white wall before buying anything.
+
+The Nikon D5100 is out of the streaming plan. It isn't on [Nikon's Webcam Utility list](https://www.nikonusa.com/content/webcam-utility); its mini-HDMI Live View would be an experiment, not a verified continuous 1080p60 replacement. No second HDMI capture device budgeted.
+
+### 4. One upload from the Acer
+
+A camera's USB resolution doesn't set the home upload rate. OBS can shrink a large camera image into a corner and encode one 1080p60 program. For a private wired rehearsal, start with that and measure sustained upload, dropped frames, and latency. [Twitch's standard 1080p60 guidance](https://help.twitch.tv/s/article/broadcasting-guidelines?language=en_US) is 6 Mbps video; I'd aim for at least 10 Mbps of stable upload for a feed at that bitrate. [YouTube's recommendations](https://support.google.com/youtube/answer/2853702?hl=en) are 12–17 Mbps at 1080p60 and 35–50 Mbps at 4K60, depending on the codec. These are planning targets, not measured home speeds.
+
+When the cloud pipeline is ready, the Acer sends **one clean feed** sized for the quality we want to preserve. AWS adds the overlays and sends separately encoded feeds directly to Twitch and YouTube, subject to each platform's supported modes. The upload from home is the one source feed, not the sum of the two destinations. Keep the local HDR master and the co-driver independent of that decision.
+
+## The upper screen: Neo pair or Studio Display?
+
+The existing **27-inch Acer V277** is the screen ChopPi drives at **1920 × 1080, 75 Hz** over HDMI. It already has audio in this setup. The Apple option would add a built-in camera and mic array as well as improving the screen and replacing its speaker system. The comparison is with the **regular 2026 Studio Display**, not the XDR.
+
+| Keep the V277 + Neo pair | Replace it with Apple Studio Display |
+| --- | --- |
+| **$129.98** at listed prices for camera and light. The Acer monitor stays with ChopPi, and the camera plugs directly into the Windows capture host. | **[From $1,599](https://www.apple.com/shop/buy-mac/studio-display)** before mounting hardware and any light. That's **$1,469.02 more** than the Neo pair, comparing the two purchases as listed. |
+| 1080p60 camera, with an adjustable light. Place the camera near eye level, independently of where the Pi screen sits. Keep the V277's existing audio. | [27-inch 5120 × 2880 at 60 Hz](https://www.apple.com/studio-display/specs/), **12 MP Center Stage camera with Desk View**, three mics, and six speakers. The 12 MP spec is sensor resolution, not a promise of OBS capture at 1080p60. No dedicated soft face light is included. |
+| HDMI from the Pi still works exactly as before. The webcam doesn't change display routing. | One upstream Thunderbolt host connection and **no HDMI input**. Best used as a screen and camera for a supported Mac. Plugging the Mac in does not deliver the built-in webcam to OBS on the Acer. |
+| Keeps the familiar dashboard and doesn't change the center stack. | If it earns a place as a Mac editing screen, order the **100 × 100 mm VESA** version for an arm. The panel with that mount is **11.9 lb**; rate the arm, desk or wall support for the weight and reach, and check where the top-edge camera lands. |
+
+**Why the cable matters:** [Raspberry Pi 5 outputs display video over micro-HDMI](https://www.raspberrypi.com/products/raspberry-pi-5/); its USB-C connection is for power. Its advertised HDMI display output is up to 4K60. The Studio Display takes its host signal over Thunderbolt, so a normal HDMI cable or a simple USB-C adapter isn't a drop-in path to this display's 5K picture and built-in peripherals. The Acer laptop is a different case: a Thunderbolt connection is worth testing if this display is already available, but Apple's compatibility list doesn't include Windows PCs. Don't assume 5K, camera, mic, speakers, or Center Stage all work as needed on this Acer without testing them on the exact setup.
+
+**What I'd buy for this job:** The $130 camera-and-light pair. Moving a webcam closer to eye level and softening the light helps a small facecam more than replacing the Pi's monitor. The Studio Display could make sense later as a **Mac-owned 5K editing screen**, with ChopPi kept on the V277 or its dashboard shown on the Mac separately if we build that feature. The screen has to earn its spot for editing and daily work. It doesn't solve the Acer's facecam job on its own.
