@@ -41,3 +41,39 @@ I'd keep a mild body wash for the spots that need it, especially the underarms a
 So yes, one bottle can do two jobs. It still has to show up for both shifts.
 
 [Back to Shower Thoughts in the diary index](https://github.com/tejas-adg/tejas-adg/wiki#shower-thoughts)
+
+---
+
+## The cloth that made it click
+
+In high school, we had to make soap in chemistry lab. It was a required assignment, but I'm calling it an activity now. Our teacher gave us a piece of cloth with ink blotted all over it. First we tried the two starting materials on their own: the sodium hydroxide solution and the oily ingredient. Neither did much to the stain. Then we rubbed the cloth with the soap mixture we'd made. The ink went from very much there to almost gone.
+
+I suspect our teacher knew exactly which ink to pick. That's part of what made the demonstration so good. Nobody had to tilt the cloth toward the light and say, "I think it's slightly less blue over here." We could just see it. Of course, the experiment showed what worked on *that* ink and cloth, not that a bar can take permanent marker off every shirt I own.
+
+## What saponification put on that cloth
+
+The reaction has a wonderful name: **saponification**. A fat or oil contains molecules called triglycerides. Sodium hydroxide breaks their ester bonds, releasing **glycerol** and turning the fatty-acid parts into **sodium salts of fatty acids**. Those salts are the soap. One end of a soap molecule likes water; its long tail likes oil. The two starting materials hadn't suddenly decided to cooperate on the cloth. We'd made molecules that could help pull grime into the rinse water. [OpenStax: the chemistry of soap](https://openstax.org/books/organic-chemistry/pages/27-2-soap).
+
+A modern shampoo or body wash can get to that same useful shape by another chemical route. For example, **sodium cocoate** on [Kirk's Castile bar](https://kirkssoap.com/products/fragrance-free-castile-bar-soap) is a mixture of soap salts from coconut oil. **Coco-glucoside** in [Vanicream Gentle Body Wash](https://www.vanicream.com/product/vanicream-body-wash) has a sugar-based, water-friendly head. **Sodium cocoyl glutamate** in [Vanicream Shampoo](https://www.vanicream.com/product/free-and-clear-shampoo) uses an amino-acid-derived head. Both Vanicream formulas list coco-glucoside and sodium cocoyl glycinate. So much for the idea that the two aisles are doing entirely different chemistry.
+
+Both labels also list sodium hydroxide. A formula can use it to adjust pH; its presence on a label alone doesn't mean the bottle is soap or tell you the pH of what's inside. What matters is what was made, what else is in the mix, and how much of it you use.
+
+Chemists can blend these cleansers to tune how they lather, rinse, or feel on hair and skin. That doesn't make every modern formula milder than every bar. In the U.S., an ordinary shampoo or body wash sold for cleansing is generally a cosmetic. The law requires the responsible company to keep evidence supporting its product's safety, but FDA generally does **not** approve cosmetics before sale. A product that qualifies as true soap and is sold only as soap falls under the Consumer Product Safety Commission; a shampoo marketed to treat dandruff can be both a cosmetic and a drug. [FDA on soap, cosmetics, and drugs](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-or-it-soap) · [FDA on cosmetic safety requirements](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/modernization-cosmetics-regulation-act-2022-mocra).
+
+## Three-in-one: can the conditioner survive the shampoo?
+
+Yes. [One actual shampoo-conditioner-body wash from Suave](https://www.suave.com/products/mens-charcoal-3-in-1-shampoo-conditioner-body-wash) lists cleansing surfactants alongside dimethiconol, a silicone, and a modified guar polymer. In some conditioning shampoos, adding water during rinsing makes the surfactant and conditioning polymer form tiny clusters that help conditioning ingredients deposit on hair. [Researchers tested that behavior along with wet combing and silicone deposition](https://pubmed.ncbi.nlm.nih.gov/19450423/). That's evidence for the trick, not a test of this particular three-in-one.
+
+I'd take a three-in-one on a trip if my hair and skin liked it. At home, if the ends of my hair needed more slip, I'd rather shampoo the scalp and put separate conditioner on the ends. That way I can change one without changing both. Three jobs in one bottle is a clever convenience. It's not a promise that all three will suit me equally well.
+
+## The soap dish has entered the chat
+
+Is a bar more efficient? **A solid bar packs well and doesn't need a bottle; that doesn't make it a better cleaner in every shower.** Hard water contains calcium and magnesium that can turn some of the soap into insoluble scum. That's some of your soap spent making the stuff you now have to clean off the tray. Many non-soap surfactants don't make that same kind of deposit. [OpenStax on why soap forms scum in hard water](https://openstax.org/books/organic-chemistry/pages/27-2-soap).
+
+In a place I'm renting, I'd rather rinse a pump bottle than negotiate with somebody else's built-in soap dish. If I have a tray that drains and my skin tolerates the bar, I'd happily use one. How long either lasts depends on how generously I dispense it, or whether I leave the bar sitting in a puddle. The lab never made us factor in the security deposit.
+
+## What I'd actually put in the shower
+
+1. **Body wash, especially for a rental: [Vanicream Gentle Body Wash](https://www.vanicream.com/product/vanicream-body-wash).** My everyday pick: fragrance-free, soap-free, and easy to dispense without leaving a wet bar on the ledge. [12 fl oz at Target](https://www.target.com/p/-/A-84697206).
+2. **If I want an actual soap bar: [Kirk's Fragrance Free Castile Bar Soap](https://kirkssoap.com/products/fragrance-free-castile-bar-soap).** This is the coconut-oil soap that connects directly to the lab story. I'd use a draining dish. If true soap leaves my skin tight or dry, I'd pick the body wash instead.
+3. **Shampoo: [Vanicream Shampoo](https://www.vanicream.com/product/free-and-clear-shampoo).** A fragrance-free everyday starting point when I want to clean my scalp without picking a fragrance or a treatment. Formerly called Free & Clear. [12 fl oz at Target](https://www.target.com/p/-/A-49121578).
