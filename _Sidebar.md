@@ -12,6 +12,7 @@
 **💜 From the workbench**
 - [Afterglow Outside the Window](https://github.com/tejas-adg/tejas-adg/wiki/Afterglow-Outside-the-Window)
 - [Four Progress Bars You Can Read From the Couch](https://github.com/tejas-adg/tejas-adg/wiki/Four-Progress-Bars-You-Can-Read-From-the-Couch)
+- [The Last Inch of the Brake Pedal](https://github.com/tejas-adg/tejas-adg/wiki/The-Last-Inch-of-the-Brake-Pedal)
 
 **Field Notes**
 - [Start here](https://github.com/tejas-adg/tejas-adg/wiki/Field-Notes)
