@@ -1,12 +1,24 @@
 # The Last Inch of the Brake Pedal
 
-*December 12, 2026 · Diary After Dark · Personal side project / streaming plan*
+*December 12, 2026 | Diary After Dark | Virtual co-driver research plan*
 
 The first thing I want my GTA VI co-driver to learn is how to stop a car without making everybody in it nod at once.
 
 There’s a tiny part of a good stop that I love: you’ve made it clear you’re stopping, and just before the wheels quit turning, you ease the pedal a little. You don't creep for half a block. You don't arrive at the line with a little headbutt. I want to see whether I can give a virtual car that same feel. Vice City can wait a minute. The first town on this road trip is an empty test map.
 
-The bigger idea is a slow, role-play Story Mode playthrough, maybe spread over a year, with a local co-driver I can hand the controls to for short stretches. February 15, 2027 is a possible start, not an announced date. If the rest of life is busy, 2028 is fine. This is a plan, not a working driver or a stream schedule.
+## Research question
+
+Can a local co-driver learn to navigate and control a vehicle across unfamiliar simulated roads, camera views and vehicle dynamics, while recognizing when it no longer has enough evidence to act? Start with a repeatable straight-line stop. Add visual pose, route decisions, cinematic tracking, and unfamiliar worlds one variable at a time. The result should be explainable from the run log, including the failures.
+
+**Scope.** Private simulator or authorized single-player experiments only. No real vehicles, public roads, or passengers in this project. Anything that might eventually inform a warning-only professional driver aid is a separate research program, not a feature of this system. Every threshold below is a proposed criterion or target, not a measured result.
+
+| Hypothesis | Comparison | Primary records |
+| --- | --- | --- |
+| Feedback on measured speed improves the stop, not just pedal appearance. | Manual reference vs. scripted pedal ramp vs. speed-tracking controller. | Signed stop error, time-to-stop, creep, and filtered jerk. |
+| Fixed chase view is easier to localize from than a detached shot. | Matched chase and cinematic recordings, including lost and ambiguous views. | Frame age, wrong-car lock, first correct reacquisition, and handoff. |
+| Navigation and motion can transfer separately. | Freeze settings before grading in the held-out simulator. Then change only one condition. | Route completion, wrong turns, contacts, interventions, and failures. |
+
+For the desk illustration, purchase records, OBS, capture and AWS broadcast plan, see [Four Machines, One Night in Vice City](Four-Machines-One-Night-in-Vice-City#the-first-stream-before-the-whole-room).
 
 ## First, give it the road
 
@@ -16,7 +28,7 @@ The first exercise is forward, release, brake, hold. Then reverse as a **separat
 
 **What smooth means:** Use a cubic Bézier to shape a pedal ramp and compare it with a smooth target-speed curve. A pretty pedal curve doesn't guarantee a pretty stop: the car, tires, and terrain decide what actually happens. Track actual speed against the target and ease off near zero only if the stop still lands at the marker. If the car is running out of room, stop the run rather than prioritizing a graceful curve.
 
-One simulation-only starting point is the quintic ease-out `v = v0 × (1 − 10u³ + 15u⁴ − 6u⁵)`, with `u` running from 0 to 1 over the stop window. The ideal curve starts and ends with zero acceleration and zero jerk. At 6 m/s over five seconds, its reference distance is 15 m; that's a test input, not a measured result. The log should tell us how close the simulated car really got, how long it crept before stopping, whether it overshot or rolled back, and how sharply acceleration changed. Plot filtered acceleration and jerk alongside the raw speed and the two pedal commands. Compare a manual reference, the Bézier pedal ramp, and the speed-tracking run under identical conditions.
+One simulation-only starting point is the quintic ease-out `v = v0 × (1 − 10u³ + 15u⁴ − 6u⁵)`, with `u = t/T` over a stop window of duration `T`. Its integrated reference distance is `v0*T/2`. The ideal curve starts and ends with zero acceleration and zero jerk. At 6 m/s over five seconds, its reference distance is 15 m; that's a test input, not a measured result. The log should tell us how close the simulated car really got, how long it crept before stopping, whether it overshot or rolled back, and how sharply acceleration changed. Plot filtered acceleration and jerk alongside the raw speed and the two pedal commands. Compare a manual reference, the Bézier pedal ramp, and the speed-tracking run under identical conditions.
 
 | Gate | What counts as a pass |
 | --- | --- |
@@ -27,7 +39,11 @@ One simulation-only starting point is the quintic ease-out `v = v0 × (1 − 10u
 
 The BeamNG data is a teaching aid, not part of the Xbox project. On Xbox, the co-driver sees ordinary gameplay HDMI and presses ordinary controls from outside the console. No game-code edits, no memory inspection, no radio impersonation, no cloud inference, and no Online automation.
 
-## What's on the workbench
+### How to make the result repeatable
+
+Fix the scenario, vehicle setup, starting speed band and stop marker before testing. Save a small set of repeated runs for each approach, including the ugly ones. Compare distributions rather than best takes; specify the tolerance for stop error and the filter for jerk before benchmarking. Use simulator speed and position for scoring, but keep them out of the visual-only input path. Record run version, camera mode, capture timestamps and control authority so a failure can be replayed without the controller connected.
+
+## Apparatus and input verification
 
 A full Xbox pad has [six analog axes](https://learn.microsoft.com/en-us/windows/uwp/gaming/raw-game-controller): two on each stick, plus both triggers. The straight-line exercise can start with throttle and brake; add steering for the loop. Digital buttons aren't automatically safe to drive as logic-level outputs: the first thing to find out is how the controller senses a switch closure.
 
@@ -35,108 +51,9 @@ The reversible Xbox route is the [Xbox Adaptive Controller](https://assets.xboxs
 
 For this job, **four analog channels and real 12-bit acquisition** matter more than a heroic bandwidth number. Four channels let us compare a reference and three signals in one capture; measure the other axes in a second pass. Use a DMM for the DC baseline and the scope for noise, boot transients, and timing.
 
-| Pick | Four-channel scope with its own display | Why I'd choose it |
-| --- | --- | --- |
-| **Desk: RIGOL DHO914S** | 125 MHz, 12-bit, up to 1.25 GSa/s and 50 Mpts, 7-inch touch display. Peak memory and sample rate are not per channel with everything enabled. Optional logic probe for digital capture; built-in generator on the S model. [RIGOL specs](https://www.rigolna.com/products/digital-oscilloscopes/dho900/dho914s/) · [channel limits](https://eu.rigol.com/eu/Images/DHO900_DataSheet_EN_tcm30-5747.pdf) | My first pick for the controller bench. The knobs and mixed-signal option make it easy to compare a DAC update with what the pad actually sees. |
-| **Portable: Micsig STO1004, current Gen 6 revision** | 100 MHz, 12-bit, four analog channels, up to 1 GSa/s and 110 Mpts, 8-inch 1280×800 screen, built-in battery. [Micsig Gen 6 specs](https://www.micsig.com/index.php/STOxilieKUN/6.html) | The same useful measurement class in a battery tablet. Check the exact generation before buying; listings for the same model name don't all match the current spec sheet. |
-
 Keep this to low-voltage controller work. Verify the ground reference before attaching clips, and don't treat a battery-powered scope as proof that its individual channels are isolated. Never defeat protective earth to make a measurement; use a suitable differential probe when the reference calls for it. [Tektronix probe primer](https://www.tek.com/en/documents/whitepaper/abcs-of-probes-primer)
 
-The [TI DAC80508-04EVM](https://www.ti.com/tool/DAC80508-04EVM) stays on the shortlist, not the shopping cart. Its eight outputs can cover six axes *if* the measured signal ranges and loading are compatible. The design should hold the external outputs off through power-up, then apply calibrated neutral values before arming. On loss of a heartbeat, the controller interface must give up control independently of the model. A precision DAC doesn't make a stop feel better if the zero point is wrong.
-
-## Which computer gets the view?
-
-**Use the Acer first.** It's already the Windows BeamNG machine. Its RTX 5070 Ti Laptop GPU can run the local vision experiments, and OBS can use [NVENC](https://obsproject.com/kb/hardware-encoding) for video encoding. Start with a modest capture feed for the driver, then measure median and worst-tail frame age, dropped frames, inference time, and OBS headroom during a private recording. Use the same test scene for comparisons. A capture card's USB feed, the passthrough to the monitor, and the game render are three different things with different limits. Verify the actual capture and passthrough combination rather than assuming the monitor must drop to the inference resolution.
-
-**The dream desk: Mac Studio M5 Ultra.** Apple's [top U.S. configuration](https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-512gb-memory-16tb-storage) is a 36-core CPU, 80-core GPU, 32-core Neural Engine, 512 GB unified memory, and 16 TB SSD. The [base Ultra](https://www.apple.com/mac-studio/specs/) starts at 30 CPU cores, 64 GPU cores, 96 GB unified memory, and a 1 TB SSD. The Ultra has dedicated media engines, and OBS supports Apple hardware encoding. It could be a dedicated Xbox capture, inference, editing, and streaming station while the Acer stays the BeamNG test box. It is not a native replacement for the Windows BeamNG setup, and CUDA code does not move to a Mac unchanged. I'd test the same capture device, model, color handling, controller handoff, and OBS scene using a Metal-compatible runtime or Core ML before migrating. It takes measurements, not 512 GB of memory, to justify buying the top one for this job.
-
-Keep the FPGA optional and useful. On either desk, a host can handle local vision and planning while the FPGA handles deterministic output and the watchdog. A [Zybo Z7-20](https://github.com/Digilent/Zybo-Z7-20-HDMI) is appropriate for a separate HDMI crop/resize bench experiment. It's not the centerpiece of the production passthrough. No hardware has been qualified or bought.
-
-## AWS gets the glitter, not the pedals
-
-The show has its own track: violet-and-gold chat cards, a little glow for a Super Chat, and the occasional dramatic title when nothing much is happening. That can all run separately from the driver.
-
-**Planned:** Read eligible YouTube live events through the [official Live Chat API](https://developers.google.com/youtube/data/reference/rest/v3/liveChatMessages/streamList). Use a small AWS worker only while live (an ECS Fargate task is one candidate for the long-lived upstream connection). Normalize and deduplicate events, reject anything not approved for display, and push display-only messages over [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/websocket-api-chat-app.html). Serve the overlay artwork from S3 behind CloudFront. For the dream setup, the clean program goes up once, AWS composites and encodes it, and the cloud sends finished feeds straight to Twitch and YouTube. Local OBS compositing remains a rehearsal option, not the production return path. See [Four Machines, One Night in Vice City](https://github.com/tejas-adg/tejas-adg/wiki/Four-Machines-One-Night-in-Vice-City#the-show-leaves-from-the-cloud). Keep authorization tokens server-side, escape chat as text, and make alerts dismissible. Start with synthetic events and a static fallback. Platform eligibility, API limits, logging, retention, and cost can get their own build note later.
-
-There is no route from chat to the controller. If AWS or the chat feed goes down, the sparkles go dark; the driver and local recording don't care. If the streaming platform goes down too, the local recording can continue.
-
-The first clip I'd publish isn't a trailer. It's one slow lap, one good stop, and a hand back to me, all without a cut.
-
-
-## The desk decisions, in order
-
-*December 12, 2026. This appendix records the working choices; prices are snapshots in U.S. dollars, before tax and shipping. Nothing was ordered. The earlier maxed-out Mac spec is the starting thought experiment, not the current configuration.*
-
-### 1. From the Arachnid to a parts-built tower
-
-The [dream desk sketch](Four-Machines-One-Night-in-Vice-City) started with an ORIGIN Arachnid and a fully optioned Mac Studio. The Series X, portable Acer, Alienware, and upper Acer V277 are already here. The two portrait Odyssey Ark displays and The Frame are part of the room plan, not required for the first stream.
-
-- **ORIGIN benchmark:** $11,508 for the configured Arachnid, or **$11,707.99** with the separate Windows 11 Pro allowance. Core Ultra 9 285K, factory-liquid RTX 5090 32 GB, 64 GB DDR5, 2 TB boot and 4 TB project storage, and the builder's Corsair HX1200i. This is the earlier promotion quote, not today's checkout price.
-- **DIY brief:** Keep the Ultra 9, a liquid 5090, 64 GB in two sticks, 6 TB across two SSDs, and Windows 11 Pro. Pull forward the parts that can survive several rebuilds: the roomy black **Corsair 9000D RGB AIRFLOW** and the **Seasonic PRIME TX-1600 ATX 3.1**, with its [12-year warranty and native 12V-2×6 cable](https://seasonic.com/atx3-prime-tx/). The case can take a second **Mini-ITX** system with its own small PSU, not a second full-size board. That's future room, not another system to buy today.
-
-| DIY part | Saved choice | Listed price |
-| --- | --- | ---: |
-| CPU | Intel Core Ultra 9 285K | $629.99 |
-| Board | ASUS ROG Maximus Z890 Hero | $496.26 |
-| GPU | MSI RTX 5090 SUPRIM LIQUID SOC 32 GB | $7,199.99 |
-| RAM | Corsair Vengeance RGB, 64 GB (2 × 32 GB), DDR5-5600 CL40 | $1,039.99 |
-| Boot SSD | Samsung 9100 PRO 2 TB, PCIe 5.0 | $379.99 |
-| Project SSD | Samsung 990 PRO 4 TB, PCIe 4.0 | $699.99 |
-| Power | Seasonic PRIME TX-1600 ATX 3.1 | $559.99 |
-| OS | Windows 11 Pro retail USB | $198.99 |
-| | Newegg Builder discounts at the time | −$30.00 |
-| | **[Newegg Build List](https://newegg.io/6c2a350)** | **$11,175.19** |
-| Case | [Corsair 9000D RGB AIRFLOW, black](https://www.corsair.com/us/en/p/pc-cases/cc-9011273-ww/9000d-rgb-airflow-super-full-tower-pc-case-cc-9011273-ww) | $519.99 |
-| CPU cooler | [ARCTIC Liquid Freezer III Pro 360 A-RGB](https://www.newegg.com/p/2YM-004H-00079), separately listed | $169.98 |
-| | **DIY tower estimate** | **$11,865.16** |
-
-The MSI saved **$300** against the initial Gigabyte liquid 5090. The whole DIY tower still came in **$157.17 above** ORIGIN plus Pro. At those other prices the GPU would need to be **$7,042.82** to tie. The memory entry is a price placeholder; I'd recheck a board-validated 64 GB DDR5-6400 CL32 kit instead of paying four figures for 5600 CL40. We saved the list rather than loading a Newegg cart. Newegg was out of the black 9000D, so one case was staged in Corsair's cart without checkout. The public link goes to the case itself.
-
-Keep the GPU's sealed cooler and an independent ARCTIC CPU loop for the first build. The [independent ARCTIC Pro test](https://www.tomshardware.com/pc-components/liquid-cooling/arctic-liquid-freezer-iii-pro-review/2) makes a better case for that choice than filling every radiator slot. If custom plumbing becomes its own project later, [Corsair Hydro X](https://help.corsair.com/hc/en-us/sections/360004037552-Custom-Liquid-Cooling-Hydro-X-Series) is a reasonable starting ecosystem. For EK, check spares and who actually handles the warranty for that part; [LM TEK took over EK brand operations](https://www.ekwb.com/news/ek-brand-transition-lm-tek-d-o-o-the-home-of-ek-brand-takes-over-operations/). See [The Tower We Could Build Ourselves](The-Tower-We-Could-Build-Ourselves) for the slot map, fit checks, and the full parts reasoning.
-
-### 2. Buy breadth first; capture on the Acer first
-
-The original $29,799 Mac was a top chip with maxed memory and storage. The working pick is the [36-core CPU / 80-core GPU M5 Ultra](https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-96gb-memory-1tb-storage), keeping the included **96 GB and 1 TB**, quoted at **$6,799**. That's $23,000 below the maxed configuration and **$5,066.16 less up front** than the DIY tower at the recorded prices. Buying both later at the same prices wouldn't change the combined cost.
-
-**Mac first** opens up Xcode, the iPhone/iPad share-sheet project, and a separate editing desk. The 1 TB internal drive is a reason to plan external SSD space for active projects, not a reason to buy 16 TB from day one. **Tower first** would make sense if the Acer cannot run BeamNG, OBS, and the local co-driver together without missed frames or late inputs at the settings I want. The 5090 brings CUDA headroom and replaceable parts; it doesn't open a new platform. The first purchase in this comparison buys a new capability rather than an unmeasured reduction in rendering time.
-
-The [Elgato 4K X](https://www.elgato.com/us/en/p/game-capture-4k-x) was budgeted at **$249.99**, not purchased. The Series X sends HDR10 to its HDMI input. HDMI passthrough keeps HDR10 on the Alienware, while USB sends the capture feed to a computer. [Elgato says the 4K X tone-maps that USB feed to SDR before it reaches a Mac](https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates). So the **Windows Acer is the starting capture host**. It can use a supported Windows HDR mode for a local master; the Mac can edit the file later. HDR gameplay, HDR recording, and HDR delivery to viewers are three separate choices.
-
-### 3. A little facecam, a little soft light
-
-| Option | Observed price | Why it stayed or went |
-| --- | ---: | --- |
-| [Elgato Facecam Neo](https://www.elgato.com/us/en/p/facecam-neo) | $39.99 listed; retailer checkout not verified at that price | **Selected.** 1080p60 is plenty for the corner of a gameplay scene. |
-| [Logitech StreamCam](https://www.logitech.com/en-us/shop/p/streamcam.960-001281) | $99.99 listed | Same 1080p60 target, $60 above the Neo listing. [C922](https://www.logitech.com/en-us/shop/p/c922-pro-stream-webcam) does 60 fps at 720p, so it misses the full-HD floor. |
-| [Logitech MX Brio](https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam.960-001554) | $169.99 listed | 4K30 or 1080p60. Better fit if the camera often fills the picture. |
-| [Elgato Facecam 4K](https://www.elgato.com/us/en/p/facecam-4k) | $199.99 listed | 4K60 over USB 3 in MJPEG; [HDR camera modes top out at 30 fps](https://help.elgato.com/hc/en-us/articles/37611351550609-Elgato-Facecam-4K-Technical-Specifications). Detail for full-screen camera shots and crops, not a requirement for the first stream. |
-| [Logitech Litra Glow](https://www.bestbuy.com/product/p/6493239) | $59.99 listed | A compact diffused panel; the lower-cost light option. |
-| [Elgato Key Light Neo](https://www.elgato.com/us/en/p/key-light-neo-black) | $89.99 listed | **Selected.** Brighter on a [5 V / 3 A supply](https://help.elgato.com/hc/en-us/articles/25946490270477-Elgato-Key-Light-Neo-Brightness-Information) and matches the Neo camera setup. |
-
-The **Facecam Neo + Key Light Neo** total is **$129.98 at listed prices**, about **$379.97** with the 4K X. Elgato directs webcam shoppers to a retailer; one direct checkout for the pair wasn't confirmed. Start with the light just above eye level and off to one side. It can sit somewhere other than the top of the display, which matters on a tall stack. Or try a lamp bounced off a white wall before buying anything.
-
-The Nikon D5100 is out of the streaming plan. It isn't on [Nikon's Webcam Utility list](https://www.nikonusa.com/content/webcam-utility); its mini-HDMI Live View would be an experiment, not a verified continuous 1080p60 replacement. No second HDMI capture device budgeted.
-
-### 4. One upload from the Acer
-
-A camera's USB resolution doesn't set the home upload rate. OBS can shrink a large camera image into a corner and encode one 1080p60 program. For a private wired rehearsal, start with that and measure sustained upload, dropped frames, and latency. [Twitch's standard 1080p60 guidance](https://help.twitch.tv/s/article/broadcasting-guidelines?language=en_US) is 6 Mbps video; I'd aim for at least 10 Mbps of stable upload for a feed at that bitrate. [YouTube's recommendations](https://support.google.com/youtube/answer/2853702?hl=en) are 12–17 Mbps at 1080p60 and 35–50 Mbps at 4K60, depending on the codec. These are planning targets, not measured home speeds.
-
-When the cloud pipeline is ready, the Acer sends **one clean feed** sized for the quality we want to preserve. AWS adds the overlays and sends separately encoded feeds directly to Twitch and YouTube, subject to each platform's supported modes. The upload from home is the one source feed, not the sum of the two destinations. Keep the local HDR master and the co-driver independent of that decision.
-
-## The upper screen: Neo pair or Studio Display?
-
-The existing **27-inch Acer V277** is the screen ChopPi drives at **1920 × 1080, 75 Hz** over HDMI. It already has audio in this setup. The Apple option would add a built-in camera and mic array as well as improving the screen and replacing its speaker system. The comparison is with the **regular 2026 Studio Display**, not the XDR.
-
-| Keep the V277 + Neo pair | Replace it with Apple Studio Display |
-| --- | --- |
-| **$129.98** at listed prices for camera and light. The Acer monitor stays with ChopPi, and the camera plugs directly into the Windows capture host. | **[From $1,599](https://www.apple.com/shop/buy-mac/studio-display)** before mounting hardware and any light. That's **$1,469.02 more** than the Neo pair, comparing the two purchases as listed. |
-| 1080p60 camera, with an adjustable light. Place the camera near eye level, independently of where the Pi screen sits. Keep the V277's existing audio. | [27-inch 5120 × 2880 at 60 Hz](https://www.apple.com/studio-display/specs/), **12 MP Center Stage camera with Desk View**, three mics, and six speakers. The 12 MP spec is sensor resolution, not a promise of OBS capture at 1080p60. No dedicated soft face light is included. |
-| HDMI from the Pi still works exactly as before. The webcam doesn't change display routing. | One upstream Thunderbolt host connection and **no HDMI input**. Best used as a screen and camera for a supported Mac. Plugging the Mac in does not deliver the built-in webcam to OBS on the Acer. |
-| Keeps the familiar dashboard and doesn't change the center stack. | If it earns a place as a Mac editing screen, order the **100 × 100 mm VESA** version for an arm. The panel with that mount is **11.9 lb**; rate the arm, desk or wall support for the weight and reach, and check where the top-edge camera lands. |
-
-**Why the cable matters:** [Raspberry Pi 5 outputs display video over micro-HDMI](https://www.raspberrypi.com/products/raspberry-pi-5/); its USB-C connection is for power. Its advertised HDMI display output is up to 4K60. The Studio Display takes its host signal over Thunderbolt, so a normal HDMI cable or a simple USB-C adapter isn't a drop-in path to this display's 5K picture and built-in peripherals. The Acer laptop is a different case: a Thunderbolt connection is worth testing if this display is already available, but Apple's compatibility list doesn't include Windows PCs. Don't assume 5K, camera, mic, speakers, or Center Stage all work as needed on this Acer without testing them on the exact setup.
-
-**What I'd buy for this job:** The $130 camera-and-light pair. Moving a webcam closer to eye level and softening the light helps a small facecam more than replacing the Pi's monitor. The Studio Display could make sense later as a **Mac-owned 5K editing screen**, with ChopPi kept on the V277 or its dashboard shown on the Mac separately if we build that feature. The screen has to earn its spot for editing and daily work. It doesn't solve the Acer's facecam job on its own.
+If the experiment later uses external controller hardware, verify neutral at boot, during power loss, and on stale input. Use an independent watchdog and keep the human override physically available. The simulated car is not automatically braking just because the interface returned to neutral. Keep any capture and recording workload fixed when comparing versions. Use the Acer for early local runs; a different recording host must not change the definition of a pass.
 
 ## When the camera leaves the car
 
