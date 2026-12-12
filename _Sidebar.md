@@ -14,6 +14,7 @@
 - [Four Progress Bars You Can Read From the Couch](https://github.com/tejas-adg/tejas-adg/wiki/Four-Progress-Bars-You-Can-Read-From-the-Couch)
 - [The Last Inch of the Brake Pedal](https://github.com/tejas-adg/tejas-adg/wiki/The-Last-Inch-of-the-Brake-Pedal)
 - [Four Machines, One Night in Vice City](https://github.com/tejas-adg/tejas-adg/wiki/Four-Machines-One-Night-in-Vice-City)
+- [The Tower We Could Build Ourselves](https://github.com/tejas-adg/tejas-adg/wiki/The-Tower-We-Could-Build-Ourselves)
 
 **Field Notes**
 - [Start here](https://github.com/tejas-adg/tejas-adg/wiki/Field-Notes)
