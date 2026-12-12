@@ -170,3 +170,23 @@ Measure **photon-to-action as a chain**, rather than calling the model's inferen
 A first **proposal**, not a claim: run capture at 60 fps if the selected mode supports it, aim for fresh visual estimates at **20–30 Hz**, and budget **under 100 ms at the 95th percentile from frame arrival on the Acer to controller output** on the empty test route. Measure full capture-to-visible-response timing separately; the 100 ms processing target does not include the console's render and response time. Log misses, age of the frame used, tracking loss, time to regain confidence, and override delay. Set the stale-frame cutoff from tests on the chosen route and confirm it still works when OBS is recording. The benchmark that matters is one clean stop and a clean handoff even in the slow runs.
 
 [Tesla's Full Self-Driving (Supervised)](https://www.tesla.com/support/fsd) is inspiration for responsive behavior, not a stopwatch reference. A short, known virtual route is much more bounded, but an external HDMI player also starts with far less information than a real vehicle's built-in sensors. I wouldn't claim we're faster or better without comparable measurements. I'd rather show the same slow loop twice: first with the camera behind the car, then with a cinematic cut where the co-driver visibly knows when to keep going and when to hand the controls back.
+
+
+## The final exam: a game it has never driven
+
+*The long-term ambition is a local, supervised co-driver for virtual worlds where driving is part of the game. Tesla is the analogy for a smooth, responsive experience, not the benchmark for a real vehicle. BeamNG, GTA V and GTA VI are the development ladder. Forza Horizon is a test of whether the co-driver learned anything it can take with it.*
+
+Choose the exact Forza title, a legal solo driving mode, and a handful of short routes **after freezing the build**. Before the first scored run, freeze the vision model, controller, thresholds, route-reading rules, and success criteria. No Forza footage for project training, no built-in driving assist doing the steering, no custom HUD reader, no game-specific calibration or practice. Ordinary platform controls (the same labeled stick and triggers) are fine. If a pretrained model is used, its original training data may be unknown; call this **held out from our development and tuning**, not proof that the model has never seen a Forza image anywhere.
+
+Give it a destination via the same rule we'd use in other games, such as an operator-set waypoint visible on screen, or a simple instruction like “follow this road until the next safe stop.” A new map built from pixels **during** the run is allowed: that's the ability we're testing. A prebuilt Forza map, fresh fine-tuning, or a hand-written adapter belongs in a separate **adapted** run, never in the first result.
+
+Begin with the regular third-person view. Use daylight, a low speed cap and a quiet short route, then vary roads, weather or traffic one at a time. Make cinematic cuts a separate stress test only where that title offers suitable views. Log the first attempts, including the ugly ones:
+
+| Measure | What it tells us |
+| --- | --- |
+| Route completion and wrong turns | Did it reach the requested place, or just keep moving? |
+| Contact, off-road time and stop error | Did its steering and braking still make sense in a game with different handling? |
+| Manual overrides and cautious handoffs | Did it know when to stop issuing inputs? A timely handoff is good behavior, but does not count as a completed route. |
+| Frame age and 95th-percentile response time | Did the loop stay responsive when the picture got unfamiliar? |
+
+I'd set and publish pass criteria on the development games before seeing the held-out routes, and report the number of completed runs, contacts, interventions and failures side by side. A successful Forza test would show useful transfer to **one more game**, not that every virtual world is solved. If it recognizes the road but brakes badly, we have learned something more valuable than a victory clip: the perception transferred, but the control response did not. The longer-term win is a co-driver that can find its feet somewhere new and hand me the controls when it can't.
