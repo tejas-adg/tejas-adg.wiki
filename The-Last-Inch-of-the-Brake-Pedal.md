@@ -8,7 +8,7 @@ There’s a tiny part of a good stop that I love: you’ve made it clear you’r
 
 ## Research question
 
-How does a local co-driver decide **where to go**, and how does it turn that decision into **precise, smooth motion**? Those are two experiments: navigation chooses a path or stop point; motion control turns that target into steering, throttle, and brake inputs. Start by giving the controller a stop point directly, so we can study the motion without asking it to read the road. Then ask it to find the same point from the picture. Add route decisions, cinematic tracking, and unfamiliar worlds one variable at a time. The run log should explain the good stops and the bad ones.
+How does a local co-driver decide **where to go**, and how does it turn that decision into **precise, smooth motion**? Those are two experiments: navigation chooses a path or stop point; motion control turns that target into steering, throttle, and brake inputs. Start with a learner that gets measured motion and a stop point, but no kinematics equations. That lets us study motion before asking it to read the road. Then ask it to find the same point from the picture. Add route decisions, cinematic tracking, and unfamiliar worlds one variable at a time. The run log should explain the good stops and the bad ones.
 
 **Scope.** Private simulator or authorized single-player experiments only. No real vehicles, public roads, or passengers in this project. Anything that might eventually inform a warning-only professional driver aid is a separate research program, not a feature of this system. The virtual training objective is control quality and decision-making, not a real-world safety score. Every threshold below is a proposed criterion or target, not a measured result.
 
@@ -23,6 +23,16 @@ For the desk illustration, purchase records, OBS, capture and AWS broadcast plan
 ## First, give it the road
 
 Start in [BeamNG.drive’s Gridmap](https://www.documentation.beamng.com/official_content/levels/), in daylight, with traffic off, one car, and a fixed camera. Give it a straight axis and a stop marker as data. At first, it doesn't have to find a lane or read a minimap. We can give the test runner the car's progress along that axis and its speed through a supported simulator-side interface, if we verify one in the installed version. If not, start with recorded manual runs and a calibrated input replay; don't call replay a closed-loop driver.
+
+### Experiment one: give it the goal, not the equation
+
+On the first BeamNG runs, the learner gets time-stamped position and velocity, its own pedal commands, and the stop marker as a target. It can try different inputs and see what happened. Score the observed stop error, creep, and smoothness, not how closely it traces a curve I drew. The textbook equations and the hand-designed pedal ramps stay on my side of the bench as references, not inputs, training targets, or rules in the reward. For this comparison, start the small learner from scratch so a pretrained model cannot simply recall the formulas.
+
+Freeze the learner before testing. Run the same starting speed with the marker moved, then move only the starting speed while holding the marker fixed. Use combinations it did not train on. Keep the misses and report accuracy separately from smoothness. If it brakes at the same moment no matter where the marker is, it may have learned the timing of a familiar run, not how to stop at a target.
+
+Then ask a different question: can it predict motion it hasn't seen? On a held-out stretch where acceleration is approximately constant, give the predictor the observed starting state and acceleration estimate, plus the elapsed interval or distance needed for the comparison. Check its predictions against the logged motion and the three constant-acceleration references: `v = v0 + a*t`, `dx = v0*t + 0.5*a*t^2`, and `v^2 = v0^2 + 2*a*dx`. A fixed pedal position is not proof of constant acceleration; check the trace. The gentle stop itself has changing acceleration, so it is a separate test. Matching the reference across unfamiliar runs would be evidence that the model learned useful relationships, not proof that it stores those equations internally.
+
+### Reference runs for comparison
 
 The first exercise is forward, release, brake, hold. Then reverse as a **separate** exercise after the car is stopped, with gear and pedal behavior checked for that car. Start with just one steering axis and two pedals. Keep the car, camera, traction conditions, starting position, and target line the same while comparing runs.
 
