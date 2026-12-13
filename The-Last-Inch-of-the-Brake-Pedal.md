@@ -8,9 +8,9 @@ There’s a tiny part of a good stop that I love: you’ve made it clear you’r
 
 ## Research question
 
-Can a local co-driver learn to navigate and control a vehicle across unfamiliar simulated roads, camera views and vehicle dynamics, while recognizing when it no longer has enough evidence to act? Start with a repeatable straight-line stop. Add visual pose, route decisions, cinematic tracking, and unfamiliar worlds one variable at a time. The result should be explainable from the run log, including the failures.
+How does a local co-driver decide **where to go**, and how does it turn that decision into **precise, smooth motion**? Those are two experiments: navigation chooses a path or stop point; motion control turns that target into steering, throttle, and brake inputs. Start by giving the controller a stop point directly, so we can study the motion without asking it to read the road. Then ask it to find the same point from the picture. Add route decisions, cinematic tracking, and unfamiliar worlds one variable at a time. The run log should explain the good stops and the bad ones.
 
-**Scope.** Private simulator or authorized single-player experiments only. No real vehicles, public roads, or passengers in this project. Anything that might eventually inform a warning-only professional driver aid is a separate research program, not a feature of this system. Every threshold below is a proposed criterion or target, not a measured result.
+**Scope.** Private simulator or authorized single-player experiments only. No real vehicles, public roads, or passengers in this project. Anything that might eventually inform a warning-only professional driver aid is a separate research program, not a feature of this system. The virtual training objective is control quality and decision-making, not a real-world safety score. Every threshold below is a proposed criterion or target, not a measured result.
 
 | Hypothesis | Comparison | Primary records |
 | --- | --- | --- |
@@ -26,14 +26,14 @@ Start in [BeamNG.drive’s Gridmap](https://www.documentation.beamng.com/officia
 
 The first exercise is forward, release, brake, hold. Then reverse as a **separate** exercise after the car is stopped, with gear and pedal behavior checked for that car. Start with just one steering axis and two pedals. Keep the car, camera, traction conditions, starting position, and target line the same while comparing runs.
 
-**What smooth means:** Use a cubic Bézier to shape a pedal ramp and compare it with a smooth target-speed curve. A pretty pedal curve doesn't guarantee a pretty stop: the car, tires, and terrain decide what actually happens. Track actual speed against the target and ease off near zero only if the stop still lands at the marker. If the car is running out of room, stop the run rather than prioritizing a graceful curve.
+**What smooth means:** Use a cubic Bézier to shape a pedal ramp and compare it with a smooth target-speed curve. A pretty pedal curve doesn't guarantee a pretty stop: the car, tires, and terrain decide what actually happens. Track actual speed against the target and experiment with easing off near zero. **Passing the marker is a measurement, not a reason to end the run.** Keep recording until the car settles to a stop or reaches the same time limit set in advance for every run. If it glides past the line, measure how far it overshot and how smoothly it got there. A gentle miss and an abrupt stop on the mark tell us different things.
 
 One simulation-only starting point is the quintic ease-out `v = v0 × (1 − 10u³ + 15u⁴ − 6u⁵)`, with `u = t/T` over a stop window of duration `T`. Its integrated reference distance is `v0*T/2`. The ideal curve starts and ends with zero acceleration and zero jerk. At 6 m/s over five seconds, its reference distance is 15 m; that's a test input, not a measured result. The log should tell us how close the simulated car really got, how long it crept before stopping, whether it overshot or rolled back, and how sharply acceleration changed. Plot filtered acceleration and jerk alongside the raw speed and the two pedal commands. Compare a manual reference, the Bézier pedal ramp, and the speed-tracking run under identical conditions.
 
 | Gate | What counts as a pass |
 | --- | --- |
 | Stationary controller test | Each command maps to the intended control; neutral stays neutral through restart and disconnect. |
-| Gridmap straight line | Repeatable launch, braking, and stop at the marker; no long crawl and no throttle/brake fight. Log error and time-to-stop, not just the prettiest take. |
+| Gridmap straight line | Compare repeatability, signed stop error, time-to-stop, creep, and jerk. Keep early stops, overshoots, and runs that never settle within the test window. Watch for throttle and brake fighting each other. |
 | First handoff | A physical override wins immediately. A stuck sender, stale frame, or cable pull releases automated inputs without waiting on the model. Neutral is not a brake, so the operator must be ready to stop the car in-game. |
 | Transfer test | Add one bend, then the same task with screen pixels only. Try GTA V Story Mode on a quiet route before adding traffic or moving to GTA VI. |
 
@@ -41,7 +41,7 @@ The BeamNG data is a teaching aid, not part of the Xbox project. On Xbox, the co
 
 ### How to make the result repeatable
 
-Fix the scenario, vehicle setup, starting speed band and stop marker before testing. Save a small set of repeated runs for each approach, including the ugly ones. Compare distributions rather than best takes; specify the tolerance for stop error and the filter for jerk before benchmarking. Use simulator speed and position for scoring, but keep them out of the visual-only input path. Record run version, camera mode, capture timestamps and control authority so a failure can be replayed without the controller connected.
+Fix the scenario, vehicle setup, starting speed band and stop marker before testing. Save a small set of repeated runs for each approach, including the ugly ones. Compare distributions rather than best takes. Before benchmarking, specify the stop-error tolerance, the jerk filter, the speed and dwell that count as settled, and the time limit. Report stop accuracy and smoothness separately. A run that never settles is labeled **no stop within the window**; log its trajectory rather than treating its last position as a stop. A capture or controller failure is a separate category, not a missed-marker result. Use simulator speed and position for scoring, but keep them out of the visual-only input path. Record run version, camera mode, capture timestamps and control authority so a failure can be replayed without the controller connected.
 
 ## Apparatus and input verification
 
