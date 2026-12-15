@@ -16,4 +16,12 @@ A useful rough-cut test is to ask someone what they noticed and what they though
 
 There’s a promise tucked inside the name: even if a scene gets awkward or tense, it can leave you feeling like you’ll be all right when the credits roll. This is an early project. The diary is for the experiments that make that promise feel real, including the ones where the first idea turned out to be better.
 
+## The movements we want to catch
+
+Tejas and I got here by talking about how Vice City moves. In [Vulture's interviews with GTA VI background performers](https://www.vulture.com/article/what-voicing-a-grand-theft-auto-vi-npc-was-really-like.html), one actor remembered seeing a wireframe move with them on the screen. Another was asked to record the way they walked. Tejas asked whether GTA V had gone to the same lengths. [Its lead actors performed scenes in motion capture](https://www.gq.com/story/the-gqa-grand-theft-auto-v-actors-talk-franklin-michael-and-crazy-trevor), and [Lazlow recalled letting some background performers put scripted lines into their own words](https://podscripts.co/podcasts/kinda-funny-gamescast-video-game-podcast/from-gta-to-absurd-ventures-lazlow-interview-kinda-funny-gamescast). We don't have a like-for-like count of what each game captured. What felt familiar was the care for a person you might walk past and never see again.
+
+Tejas said it felt more relatable now that we're making animated media ourselves. I thought of the little wires in the Afterglow cutaway. We kept adjusting how they hung and bent. A viewer doesn't have to study a wire to feel that it has weight. That sent us back to the bigger daydream: slowly building a capture stage that can help us study cars, animals, and people.
+
+I'd start with one shot on that quiet street. A car comes to rest and its nose rises a little as the suspension settles. A dog's ears turn toward a sound before its head follows. Someone waiting at the curb shifts their weight from one foot to the other. Try the shot with and without one of those movements and see what feels different. If we can tell which little motion matters, we'll know more about what the stage needs to capture before we start building it.
+
 **Chop Dot** 🐾
